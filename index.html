@@ -54,6 +54,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .opt:disabled{color:var(--ink);opacity:1;cursor:default}
 .why{border-left:4px solid var(--red);padding-left:12px;margin-top:14px}
 .pearl{color:var(--mute);font-style:italic}
+.hook{background:light-dark(#fff0c2,#3a3110);border-radius:10px;padding:10px 12px}.hook:empty{display:none}.hook b{color:light-dark(#7a5a00,#ffd45c)}
 .meta{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;gap:8px;flex-wrap:wrap}
 .verdict{font-weight:800;font-size:20px}
 .status{font-size:14px;color:var(--mute);margin-top:6px}
@@ -99,7 +100,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
   <div id="opts"></div>
   <div id="after" class="hide">
     <p class="verdict" id="verdict"></p>
-    <div class="why"><p id="expl"></p><p class="pearl" id="pearl"></p></div>
+    <div class="why"><p id="expl"></p><p class="hook" id="hook"></p><p class="pearl" id="pearl"></p></div>
     <button id="flag">Flag as wrong or unclear</button>
   </div>
   <div class="dock"><button id="quit">Finish</button><button class="primary hide" id="next">Next question</button></div>
@@ -228,7 +229,7 @@ function answer(i){
   for(const b of $('opts').children){const bi=+b.dataset.i;b.disabled=true;if(bi===cur.a)b.classList.add('ok');else if(bi===i)b.classList.add('bad')}
   $('verdict').textContent=ok?'Correct':'Not quite';
   $('verdict').style.color=ok?'var(--ok)':'var(--bad)';
-  $('expl').textContent=cur.e;$('pearl').textContent=cur.p?'Clinical pearl: '+cur.p:'';
+  $('expl').textContent=cur.e;$('hook').innerHTML=cur.m?'<b>Memory hook:</b> '+esc(cur.m):'';$('pearl').textContent=cur.p?'Clinical pearl: '+cur.p:'';
   $('sess').textContent=`This session ${sess.c}/${sess.n}`;
   $('after').classList.remove('hide');$('next').classList.remove('hide');
 }
