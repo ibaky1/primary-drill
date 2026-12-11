@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Primary Drill</title>
+<meta name="claude:search" content="An offline phone question bank for emergency medicine primary exam revision in physiology, pharmacology, anatomy and pathology. You answer single-best-answer questions, read the reasoning, and watch your score by topic. The app steers practice towards weak topics and resurfaces missed questions. Styled like ECG paper with a red trace.">
+<meta name="theme-color" content="#c8102e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Primary Drill">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+/* VOICE clinical, calm, quick to read at 2am after a night shift
+   IDEA an ECG rhythm strip: pink grid paper, one red trace = your form
+   PICTURE the trace of your rolling accuracy across the top of the home screen
+   COLOUR and TYPE paper pink ground, trace red, ink near-black; Atkinson Hyperlegible
+   LAYOUT one column, thumb-reach buttons at the bottom of each screen */
+:root{color-scheme:light dark;--bg:light-dark(#fff6f6,#160d0f);--grid:light-dark(#f6c9cf,#3a2025);--grid2:light-dark(#fbe1e4,#24151a);--ink:light-dark(#1b1416,#f4e9ea);--mute:light-dark(#6d5a5e,#b8a3a7);--red:light-dark(#c8102e,#ff5a6e);--card:light-dark(#ffffff,#21161a);--ok:light-dark(#0f7b4a,#4fd497);--bad:light-dark(#c8102e,#ff6b7c);--line:light-dark(#ecd3d6,#3d2a2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.paper{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),linear-gradient(var(--grid2) 1px,transparent 1px),linear-gradient(90deg,var(--grid2) 1px,transparent 1px);background-size:40px 40px,40px 40px,8px 8px,8px 8px}
+main{max-width:680px;margin:0 auto;padding:16px 16px 120px}
+h1{font:800 34px/1.05 "Atkinson Hyperlegible",system-ui;margin:4px 0 2px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+.sub{color:var(--mute);font-size:15px;margin:0}
+.strip{height:150px;margin:14px -16px 6px;border-block:1px solid var(--grid);position:relative}
+.strip svg{position:absolute;inset:0;width:100%;height:100%}
+.big{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline}
+.big b{font-size:44px;line-height:1;color:var(--red)}
+.big span{color:var(--mute);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row small{color:var(--mute);white-space:nowrap}
+.bar{grid-column:1/-1;height:6px;background:var(--grid2);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--red)}
+.topics{display:none;padding-left:12px}.open .topics{display:block}
+button,.btn{font:inherit;font-size:17px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 16px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.primary{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:6px 14px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dock{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%);display:flex;gap:10px;justify-content:center}
+.dock button{flex:1;max-width:330px}
+.stem{font-size:18px;margin:6px 0 14px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;line-height:1.4}
+.opt.ok{border:2px solid var(--ok);background:light-dark(#e8f6ef,#10281d)}
+.opt.bad{border:2px solid var(--bad);background:light-dark(#fdecee,#2d1418)}
+.opt:disabled{color:var(--ink);opacity:1;cursor:default}
+.why{border-left:4px solid var(--red);padding-left:12px;margin-top:14px}
+.pearl{color:var(--mute);font-style:italic}
+.meta{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;gap:8px;flex-wrap:wrap}
+.verdict{font-weight:800;font-size:20px}
+.status{font-size:14px;color:var(--mute);margin-top:6px}
+textarea,input{font:inherit;font-size:16px;width:100%;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px}
+.hide{display:none!important}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+@media(prefers-reduced-motion:no-preference){.trace{stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 1.6s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<main id="home">
+  <h1>Primary Drill</h1>
+  <p class="sub" id="countdown"></p>
+  <div class="strip paper" id="strip" aria-label="Rolling accuracy trace"></div>
+  <div class="big"><div><b id="ovPct">–</b> <span>overall</span></div><div><b id="ovN">0</b> <span>answered</span></div><div><b id="dueN">0</b> <span>due for review</span></div></div>
+  <p class="status" id="sync"></p>
+
+  <h2>Practise</h2>
+  <div class="chips" id="subjChips"></div>
+  <p class="sub" style="margin-top:8px">Smart mode weights topics by how often you miss them and brings back wrong answers on a 1, 3, 7, 21 day schedule.</p>
+
+  <h2>Your tally</h2>
+  <div class="card" id="tally"></div>
+
+  <h2>Flagged questions</h2>
+  <div class="card"><p class="sub" id="flagInfo">None flagged.</p><button id="copyFlags" class="hide">Copy flagged list to send to Claude</button></div>
+
+  <details class="card"><summary>Settings and backup</summary>
+    <label>Exam date <input type="date" id="examDate"></label>
+    <p class="sub">Progress lives on this phone only. Copy a backup code now and then, and paste it here to restore.</p>
+    <div class="chips"><button id="copyBk">Copy backup code</button><button id="restoreBk">Restore from code</button></div>
+    <textarea id="bkText" rows="3" placeholder="Paste a backup code here, then tap Restore" style="margin-top:8px"></textarea>
+    <p class="status" id="bkMsg"></p>
+  </details>
+  <div class="dock"><button class="primary" id="go">Start smart practice</button><button id="review">Review mistakes</button></div>
+</main>
+
+<main id="quiz" class="hide">
+  <div class="meta"><span id="qTag"></span><span id="sess"></span></div>
+  <p class="stem" id="stem"></p>
+  <div id="opts"></div>
+  <div id="after" class="hide">
+    <p class="verdict" id="verdict"></p>
+    <div class="why"><p id="expl"></p><p class="pearl" id="pearl"></p></div>
+    <button id="flag">Flag as wrong or unclear</button>
+  </div>
+  <div class="dock"><button id="quit">Finish</button><button class="primary hide" id="next">Next question</button></div>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='pd.v1';
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let st=load(KEY,{log:[],q:{},flags:{},exam:'2027-08-06',subj:'All'});
+let bank=load('pd.bank',{version:0,questions:[]});
+const SUBJ=['All','Physiology','Pharmacology','Anatomy','Pathology'];
+const DAY=864e5, BOX=[0,1,3,7,21];
+let cur=null, sess={n:0,c:0}, mode='smart', lastTopic='';
+
+function persist(){save(KEY,st)}
+function localDate(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}
+
+async function sync(){
+  const n0=bank.questions.length;
+  try{
+    if(!navigator.onLine) throw 0;
+    const r=await fetch('questions.json',{cache:'no-cache'});
+    if(!r.ok) throw 0;
+    const j=await r.json();
+    if(Array.isArray(j.questions)){bank=j;save('pd.bank',bank)}
+    const added=bank.questions.length-n0;
+    $('sync').textContent=`Question bank v${bank.version}, ${bank.questions.length} questions. Synced ${new Date().toLocaleString('en-AU',{dateStyle:'medium',timeStyle:'short'})}${added>0&&n0?`, ${added} new`:''}.`;
+  }catch{
+    $('sync').textContent=bank.questions.length?`Offline. Using the saved bank (${bank.questions.length} questions).`:'Offline and no questions saved yet. Open once with internet.';
+  }
+  render();
+}
+
+function stats(filter){
+  const by={};
+  for(const q of bank.questions){
+    const s=st.q[q.id]; const k=filter(q); if(!k) continue;
+    by[k]??={n:0,c:0,qs:0}; by[k].qs++;
+    if(s){by[k].n+=s.n;by[k].c+=s.c}
+  }
+  return by;
+}
+const acc=o=>o.n?Math.round(100*o.c/o.n):null;
+const isDue=s=>s&&s.wrongEver&&s.due<=Date.now();
+
+function render(){
+  const ex=localDate(st.exam||'2027-08-06'); const days=Math.ceil((ex-new Date().setHours(0,0,0,0))/DAY);
+  $('countdown').textContent=days>0?`${days} days to your exam (${ex.toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'})})`:'Exam date has passed. Update it in settings.';
+  $('examDate').value=st.exam;
+  const all=st.log.length, right=st.log.filter(x=>x.c).length;
+  $('ovPct').textContent=all?Math.round(100*right/all)+'%':'–';
+  $('ovN').textContent=all;
+  $('dueN').textContent=bank.questions.filter(q=>isDue(st.q[q.id])).length;
+  $('subjChips').innerHTML=SUBJ.map(s=>`<button aria-pressed="${st.subj===s}" data-s="${esc(s)}">${esc(s)}</button>`).join('');
+  const bs=stats(q=>q.s);
+  $('tally').innerHTML=SUBJ.slice(1).map(s=>{
+    const o=bs[s]||{n:0,c:0,qs:0}; const a=acc(o);
+    const bt=stats(q=>q.s===s?q.t:null);
+    const tp=Object.entries(bt).sort((x,y)=>(acc(x[1])??101)-(acc(y[1])??101)).map(([t,v])=>`<div class="row"><span>${esc(t)}</span><small>${acc(v)==null?'not tried':acc(v)+'% of '+v.n}</small><div class="bar"><i style="width:${acc(v)??0}%"></i></div></div>`).join('');
+    return `<div class="subj"><div class="row" role="button" tabindex="0" data-open><strong>${esc(s)}</strong><small>${a==null?'not tried':a+'% of '+o.n} · ${o.qs} Qs ▾</small><div class="bar"><i style="width:${a??0}%"></i></div></div><div class="topics">${tp}</div></div>`;
+  }).join('');
+  const fl=Object.keys(st.flags);
+  $('flagInfo').textContent=fl.length?`${fl.length} flagged. Send them to me in the project and I'll check and fix them.`:'None flagged.';
+  $('copyFlags').classList.toggle('hide',!fl.length);
+  drawStrip();
+}
+
+function drawStrip(){
+  const el=$('strip'); const W=el.clientWidth||360, H=el.clientHeight||150;
+  const L=st.log.slice(-60); let pts=[];
+  if(L.length<2){
+    // flat baseline with one demo complex so the strip never looks broken
+    const y=H*.6; pts=`M0 ${y} L${W*.42} ${y} l8 -6 l6 6 l6 0 l5 18 l7 ${-H*.5} l7 ${H*.42} l6 -10 l14 0 l10 -12 l12 12 L${W} ${y}`;
+    el.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><path class="trace" d="${pts}" fill="none" stroke="var(--red)" stroke-width="2.5" stroke-linejoin="round"/><text x="12" y="22" fill="var(--mute)" font-size="13">Your accuracy trace appears after a few answers</text></svg>`;return;
+  }
+  let run=[]; for(let i=0;i<L.length;i++){const w=L.slice(Math.max(0,i-9),i+1);run.push(w.filter(x=>x.c).length/w.length)}
+  const dx=W/(run.length-1);
+  const p=run.map((v,i)=>`${i?'L':'M'}${(i*dx).toFixed(1)} ${(H-14-(H-36)*v).toFixed(1)}`).join(' ');
+  const y50=H-14-(H-36)*.5;
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><line x1="0" x2="${W}" y1="${y50}" y2="${y50}" stroke="var(--mute)" stroke-dasharray="4 5" opacity=".6"/><text x="${W-8}" y="${y50-6}" text-anchor="end" fill="var(--mute)" font-size="13">50%</text><path class="trace" d="${p}" fill="none" stroke="var(--red)" stroke-width="2.5" stroke-linejoin="round"/><text x="12" y="22" fill="var(--mute)" font-size="13">Last ${L.length} answers, rolling 10</text></svg>`;
+}
+
+function pool(){return bank.questions.filter(q=>st.subj==='All'||q.s===st.subj)}
+function pick(){
+  const P=pool(); if(!P.length) return null;
+  if(mode==='review'){const d=P.filter(q=>isDue(st.q[q.id]));return d.length?d[Math.floor(Math.random()*d.length)]:null}
+  const due=P.filter(q=>isDue(st.q[q.id]));
+  if(due.length&&Math.random()<.4) return due[Math.floor(Math.random()*due.length)];
+  // topic weight: Bayesian miss rate (unseen topics count as 50%), plus a floor so strong topics still appear
+  const tt={}; for(const q of P){const k=q.s+'|'+q.t; tt[k]??={n:0,c:0,qs:[]}; tt[k].qs.push(q); const s=st.q[q.id]; if(s){tt[k].n+=s.n;tt[k].c+=s.c}}
+  const ent=Object.entries(tt).map(([k,v])=>[k,v,(1-(v.c+1)/(v.n+2))+.12+(k===lastTopic?-.08:0)]);
+  let r=Math.random()*ent.reduce((a,e)=>a+e[2],0), ch=ent[0];
+  for(const e of ent){if((r-=e[2])<=0){ch=e;break}}
+  lastTopic=ch[0];
+  const qs=ch[1].qs.slice().sort((a,b)=>(st.q[a.id]?.seen||0)-(st.q[b.id]?.seen||0));
+  const fresh=qs.filter(q=>!st.q[q.id]);
+  return fresh.length?fresh[Math.floor(Math.random()*fresh.length)]:qs[0];
+}
+
+function show(){
+  cur=pick();
+  if(!cur){home(mode==='review'?'Nothing is due for review right now.':'No questions in this subject yet.');return}
+  const order=[0,1,2,3].slice(0,cur.o.length).sort(()=>Math.random()-.5);
+  $('qTag').textContent=`${cur.s} · ${cur.t}`;
+  $('sess').textContent=`This session ${sess.c}/${sess.n}`;
+  $('stem').textContent=cur.q;
+  $('opts').innerHTML=order.map((i,k)=>`<button class="opt" data-i="${i}">${'ABCD'[k]}. ${esc(cur.o[i])}</button>`).join('');
+  $('after').classList.add('hide');$('next').classList.add('hide');
+  $('flag').textContent=st.flags[cur.id]?'Flagged ✓ (tap to unflag)':'Flag as wrong or unclear';
+  window.scrollTo(0,0);
+}
+
+function answer(i){
+  const ok=i===cur.a, now=Date.now();
+  const s=st.q[cur.id]??={n:0,c:0,box:0,due:0,seen:0,wrongEver:false};
+  s.n++;s.seen=now;if(ok)s.c++;
+  if(ok){s.box=Math.min(s.box+1,4)}else{s.box=0;s.wrongEver=true}
+  s.due=s.wrongEver?now+BOX[s.box]*DAY+(s.box?0:6e5):0;
+  if(ok&&s.box===4&&s.wrongEver&&s.c>=3)s.wrongEver=false;
+  st.log.push({id:cur.id,c:ok,t:now}); if(st.log.length>3000)st.log=st.log.slice(-3000);
+  sess.n++;if(ok)sess.c++;persist();
+  for(const b of $('opts').children){const bi=+b.dataset.i;b.disabled=true;if(bi===cur.a)b.classList.add('ok');else if(bi===i)b.classList.add('bad')}
+  $('verdict').textContent=ok?'Correct':'Not quite';
+  $('verdict').style.color=ok?'var(--ok)':'var(--bad)';
+  $('expl').textContent=cur.e;$('pearl').textContent=cur.p?'Clinical pearl: '+cur.p:'';
+  $('sess').textContent=`This session ${sess.c}/${sess.n}`;
+  $('after').classList.remove('hide');$('next').classList.remove('hide');
+}
+
+function home(msg){$('quiz').classList.add('hide');$('home').classList.remove('hide');render();if(msg)$('sync').textContent=msg}
+function start(m){mode=m;sess={n:0,c:0};$('home').classList.add('hide');$('quiz').classList.remove('hide');show()}
+
+$('go').onclick=()=>start('smart');
+$('review').onclick=()=>start('review');
+$('quit').onclick=()=>home(sess.n?`Session done: ${sess.c} of ${sess.n} correct.`:'');
+$('next').onclick=show;
+$('opts').onclick=e=>{const b=e.target.closest('.opt');if(b&&!b.disabled)answer(+b.dataset.i)};
+$('flag').onclick=()=>{if(st.flags[cur.id])delete st.flags[cur.id];else st.flags[cur.id]=Date.now();persist();$('flag').textContent=st.flags[cur.id]?'Flagged ✓ (tap to unflag)':'Flag as wrong or unclear'};
+$('subjChips').onclick=e=>{const b=e.target.closest('button');if(b){st.subj=b.dataset.s;persist();render()}};
+$('tally').onclick=e=>{const r=e.target.closest('[data-open]');if(r)r.parentElement.classList.toggle('open')};
+$('tally').onkeydown=e=>{if(e.key==='Enter'){const r=e.target.closest('[data-open]');if(r)r.parentElement.classList.toggle('open')}};
+$('examDate').onchange=e=>{if(e.target.value){st.exam=e.target.value;persist();render()}};
+async function copy(t,msg){try{await navigator.clipboard.writeText(t);$('bkMsg').textContent=msg}catch{$('bkText').value=t;$('bkMsg').textContent='Copy was blocked. The text is in the box below; select and copy it.'}}
+$('copyFlags').onclick=()=>{const t=Object.keys(st.flags).map(id=>{const q=bank.questions.find(x=>x.id===id);return `${id}: ${q?q.q.slice(0,90):''}`}).join('\n');copy('Flagged Primary Drill questions:\n'+t,'Flagged list copied.')};
+$('copyBk').onclick=()=>copy(btoa(unescape(encodeURIComponent(JSON.stringify(st)))),'Backup code copied. Keep it somewhere safe.');
+$('restoreBk').onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($('bkText').value.trim()))));if(!o.q||!o.log)throw 0;st=o;persist();render();$('bkMsg').textContent='Progress restored.'}catch{$('bkMsg').textContent='That code could not be read.'}};
+new ResizeObserver(drawStrip).observe($('strip'));
+addEventListener('online',sync);
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+render();sync();
+}
+</script>
+</body>
+</html>

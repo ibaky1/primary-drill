@@ -1,0 +1,1 @@
+{"name":"Primary Drill","short_name":"Primary Drill","start_url":"./","scope":"./","display":"standalone","background_color":"#fff6f6","theme_color":"#c8102e","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"},{"src":"icon-180.png","sizes":"180x180","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
