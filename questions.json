@@ -1,6 +1,6 @@
 {
-"version": 3,
-"updated": "2026-12-11",
+"version": 4,
+"updated": "2026-12-12",
 "questions": [
 {
 "id": "phy-cv-001",
@@ -3009,6 +3009,1478 @@
 "e": "Iron deficiency produces microcytic hypochromic cells, low ferritin, high transferrin and low saturation. Ferritin is an acute phase reactant, so it can be falsely normal with inflammation. In adults, look for a bleeding source, especially in the GI tract.",
 "p": "",
 "m": "Iron deficiency 'small and pale' (microcytic, hypochromic). Low ferritin is diagnostic; normal ferritin doesn't rule it out if inflammation is present."
+},
+{
+"id": "phy-gi-003",
+"s": "Physiology",
+"t": "Gastrointestinal",
+"q": "Which hormone, released from duodenal I cells in response to fat and protein, stimulates gallbladder contraction and pancreatic enzyme secretion?",
+"o": [
+"Secretin",
+"Gastrin",
+"Cholecystokinin",
+"Motilin"
+],
+"a": 2,
+"e": "CCK is released by I cells in the duodenum and jejunum when fatty acids and amino acids arrive. It contracts the gallbladder, relaxes the sphincter of Oddi and stimulates pancreatic acinar enzyme secretion. Secretin, from S cells, responds to acid and drives bicarbonate-rich pancreatic fluid.",
+"p": "Post-prandial right upper quadrant pain after a fatty meal is CCK squeezing a gallbladder full of stones.",
+"m": "'CCK = Contract the Cholecyst (gallbladder), Kick out enzymes.' Secretin = 'Sodium bicarbonate Secretion' to neutralise acid."
+},
+{
+"id": "phy-gi-004",
+"s": "Physiology",
+"t": "Gastrointestinal",
+"q": "Most water absorption in the gastrointestinal tract occurs in the:",
+"o": [
+"Stomach",
+"Small intestine",
+"Colon",
+"Rectum"
+],
+"a": 1,
+"e": "About 8–9 L of fluid enters the gut each day from diet and secretions. The small intestine absorbs about 7 L, and the colon absorbs most of the remaining 1–2 L, leaving about 100–200 mL in stool. The colon can increase absorption to about 4–5 L a day.",
+"p": "Small bowel secretory diarrhoea (e.g. cholera) overwhelms the colon's reserve capacity.",
+"m": "'Small bowel does the bulk (7 of 9 litres), the colon just mops up.'"
+},
+{
+"id": "phy-gi-005",
+"s": "Physiology",
+"t": "Gastrointestinal",
+"q": "Bilirubin is made water-soluble in the liver by conjugation with:",
+"o": [
+"Albumin",
+"Glucuronic acid",
+"Glycine",
+"Sulfate"
+],
+"a": 1,
+"e": "Unconjugated bilirubin from haem breakdown travels bound to albumin. In hepatocytes, UDP-glucuronyl transferase conjugates it with glucuronic acid so it can be excreted in bile. Gilbert syndrome is reduced UGT activity, giving a mild unconjugated hyperbilirubinaemia.",
+"p": "",
+"m": "'Glue-curonide makes bilirubin stick to water.' Unconjugated = 'Unattached, rides on albumin'."
+},
+{
+"id": "phy-gi-006",
+"s": "Physiology",
+"t": "Gastrointestinal",
+"q": "The vomiting centre's chemoreceptor trigger zone lies in the area postrema, which is significant because it:",
+"o": [
+"Is protected by a tight blood–brain barrier",
+"Lies outside the blood–brain barrier and can sample blood-borne toxins",
+"Receives only vagal input",
+"Is located in the hypothalamus"
+],
+"a": 1,
+"e": "The area postrema in the floor of the fourth ventricle has fenestrated capillaries and sits outside the blood–brain barrier. It detects circulating emetogens such as opioids, chemotherapy and uraemic toxins. It is rich in D2, 5-HT3 and NK1 receptors, which antiemetics target.",
+"p": "",
+"m": "'Area POSTrema = the brain's POST office': it opens mail (toxins) from the blood."
+},
+{
+"id": "phy-hm-004",
+"s": "Physiology",
+"t": "Haematology",
+"q": "Platelets adhere to exposed subendothelial collagen at high shear mainly via:",
+"o": [
+"Fibrinogen binding GP IIb/IIIa",
+"Von Willebrand factor binding GP Ib",
+"Thromboxane A2",
+"ADP binding P2Y12"
+],
+"a": 1,
+"e": "In arterial flow, vWF bridges exposed collagen to platelet GP Ib–IX–V. That is adhesion. Activation then releases ADP and TXA2, and aggregation follows as fibrinogen cross-links activated GP IIb/IIIa receptors on neighbouring platelets.",
+"p": "Von Willebrand disease is the commonest inherited bleeding disorder and causes mucocutaneous bleeding.",
+"m": "'1b sticks, 2b3a links': GP Ib for adhesion, IIb/IIIa for aggregation."
+},
+{
+"id": "phy-hm-005",
+"s": "Physiology",
+"t": "Haematology",
+"q": "The normal lifespan of a circulating red blood cell is approximately:",
+"o": [
+"10 days",
+"40 days",
+"120 days",
+"1 year"
+],
+"a": 2,
+"e": "Red cells survive about 120 days before splenic macrophages remove senescent cells. Platelets last 7–10 days and neutrophils hours to days. HbA1c reflects glycaemia over about 3 months for this reason.",
+"p": "",
+"m": "'120 days, like a 4-month phone contract.' Platelets: '7–10, a week and a bit'."
+},
+{
+"id": "phy-th-002",
+"s": "Physiology",
+"t": "Thermoregulation",
+"q": "The body's thermoregulatory set point is located in the:",
+"o": [
+"Medulla oblongata",
+"Pre-optic area of the anterior hypothalamus",
+"Cerebellum",
+"Pituitary gland"
+],
+"a": 1,
+"e": "The pre-optic anterior hypothalamus integrates core and skin temperature and triggers heat loss or conservation. In fever, prostaglandin E2 raises this set point. In hyperthermia (for example heat stroke), the set point is normal but heat gain overwhelms heat loss, so antipyretics do not help.",
+"p": "Paracetamol lowers fever but is useless in heat stroke: cool the patient instead.",
+"m": "'Anterior = Air-conditioning (cooling); Posterior = Producing heat.' Fever moves the thermostat; heat stroke breaks the air-con."
+},
+{
+"id": "phy-th-003",
+"s": "Physiology",
+"t": "Thermoregulation",
+"q": "In accidental hypothermia, below which core temperature does the risk of ventricular fibrillation rise sharply?",
+"o": [
+"35 °C",
+"32 °C",
+"28 °C",
+"24 °C"
+],
+"a": 2,
+"e": "Myocardial irritability increases as the core temperature falls, and the risk of spontaneous VF rises steeply below about 28 °C (and cardiac arrest becomes likely below about 24 °C). Shivering usually fades in moderate hypothermia, removing the main source of heat production.",
+"p": "Handle severely hypothermic patients gently: rough movement can trigger VF.",
+"m": "'Below 28, the heart is in danger' — handle gently, because rough movement can trigger VF."
+},
+{
+"id": "phy-en-006",
+"s": "Physiology",
+"t": "Endocrine",
+"q": "In SIADH, which pattern of results is expected?",
+"o": [
+"Low serum osmolality with inappropriately concentrated urine and high urine sodium",
+"High serum osmolality with dilute urine",
+"Low serum sodium with very dilute urine",
+"Hypovolaemia with low urine sodium"
+],
+"a": 0,
+"e": "Excess ADH causes water retention, so serum sodium and osmolality fall. The urine is inappropriately concentrated (above about 100 mOsm/kg) despite hypo-osmolality. Patients are clinically euvolaemic, and urine sodium is usually above 30 mmol/L because of natriuresis.",
+"p": "Diagnose SIADH only after excluding hypothyroidism, adrenal insufficiency and diuretics.",
+"m": "'SIADH = Sodium In urine, Always concentrated, Dilute blood, Hold water.'"
+},
+{
+"id": "phy-en-007",
+"s": "Physiology",
+"t": "Endocrine",
+"q": "Cortisol raises blood glucose mainly by:",
+"o": [
+"Stimulating insulin release",
+"Promoting hepatic gluconeogenesis and reducing peripheral glucose uptake",
+"Increasing glycogen storage",
+"Increasing gut glucose absorption"
+],
+"a": 1,
+"e": "Cortisol upregulates gluconeogenic enzymes in the liver, mobilises amino acids from muscle and fat, and induces insulin resistance in peripheral tissues. That is why steroid therapy commonly causes hyperglycaemia.",
+"p": "",
+"m": "'Cortisol = the stress hormone that keeps sugar available for the fight.'"
+},
+{
+"id": "phy-en-008",
+"s": "Physiology",
+"t": "Endocrine",
+"q": "Thyroid hormone acts on target cells mainly by:",
+"o": [
+"Binding a cell surface G-protein receptor",
+"Binding nuclear receptors that alter gene transcription",
+"Opening ion channels",
+"Activating tyrosine kinase receptors"
+],
+"a": 1,
+"e": "T3 enters cells and binds nuclear thyroid hormone receptors, which regulate transcription of genes such as Na+/K+ ATPase and beta-adrenoceptors. This raises basal metabolic rate and heat production and sensitises tissues to catecholamines.",
+"p": "Beta-blockers control many thyrotoxic symptoms because thyroid hormone upregulates beta-receptors.",
+"m": "'Thyroid and steroids go straight to the nucleus' — lipid-soluble hormones act on genes."
+},
+{
+"id": "phy-ab-006",
+"s": "Physiology",
+"t": "Acid–base",
+"q": "Which of the following causes a respiratory alkalosis?",
+"o": [
+"Opioid overdose",
+"Early salicylate toxicity",
+"Severe COPD exacerbation",
+"Neuromuscular weakness"
+],
+"a": 1,
+"e": "Salicylates directly stimulate the respiratory centre, causing an early respiratory alkalosis, often followed by a high anion gap metabolic acidosis. Opioids, COPD and neuromuscular weakness cause hypoventilation and respiratory acidosis.",
+"p": "A mixed respiratory alkalosis plus metabolic acidosis in an adult should prompt a salicylate level.",
+"m": "'Aspirin makes you pant' — early respiratory alkalosis, later metabolic acidosis."
+},
+{
+"id": "phy-ab-007",
+"s": "Physiology",
+"t": "Acid–base",
+"q": "Large-volume 0.9% saline resuscitation tends to cause:",
+"o": [
+"Metabolic alkalosis",
+"Hyperchloraemic normal anion gap metabolic acidosis",
+"High anion gap acidosis",
+"Respiratory acidosis"
+],
+"a": 1,
+"e": "Normal saline contains 154 mmol/L each of sodium and chloride, which is far more chloride than plasma. The fall in strong ion difference lowers bicarbonate, producing a hyperchloraemic acidosis. Balanced crystalloids reduce this effect.",
+"p": "",
+"m": "'Normal saline is not normal: 154 of chloride drags bicarbonate down.'"
+},
+{
+"id": "phy-ne-006",
+"s": "Physiology",
+"t": "Neurophysiology",
+"q": "Which neurotransmitter is released at the neuromuscular junction?",
+"o": [
+"Noradrenaline",
+"Acetylcholine",
+"Glutamate",
+"Dopamine"
+],
+"a": 1,
+"e": "Motor neurons release acetylcholine, which binds nicotinic receptors on the motor end plate. That opens cation channels, causing an end-plate potential and muscle action potential. Acetylcholinesterase in the cleft rapidly ends the signal.",
+"p": "",
+"m": "'ACh = Activates Contraction here.' Nicotinic at muscle, muscarinic at organs."
+},
+{
+"id": "phy-ne-007",
+"s": "Physiology",
+"t": "Neurophysiology",
+"q": "Fast, sharp, well-localised pain is carried mainly by which fibres?",
+"o": [
+"C fibres",
+"A-delta fibres",
+"A-beta fibres",
+"B fibres"
+],
+"a": 1,
+"e": "A-delta fibres are thinly myelinated and conduct quickly, carrying first, sharp pain and cold. C fibres are unmyelinated and slow, carrying dull, burning, poorly localised second pain. A-beta fibres carry touch, which is the basis of gate control theory.",
+"p": "Rubbing a bumped elbow activates A-beta fibres, which can 'close the gate' on pain.",
+"m": "'A-delta = A-dagger (sharp); C = Crawling, burning, slow.'"
+},
+{
+"id": "phy-cv-014",
+"s": "Physiology",
+"t": "Cardiovascular",
+"q": "Atrial natriuretic peptide is released in response to:",
+"o": [
+"Low blood volume",
+"Atrial stretch",
+"Sympathetic stimulation only",
+"Hypoglycaemia"
+],
+"a": 1,
+"e": "ANP is released by atrial myocytes when they are stretched by volume overload. It increases GFR and sodium excretion, inhibits renin and aldosterone, and causes vasodilation. BNP comes mainly from ventricles and is used as a heart failure marker.",
+"p": "",
+"m": "'ANP = Atria Natriuretic Pee': stretched atria make you pee out salt."
+},
+{
+"id": "phy-cv-015",
+"s": "Physiology",
+"t": "Cardiovascular",
+"q": "Pulse pressure is mainly determined by:",
+"o": [
+"Heart rate alone",
+"Stroke volume and arterial compliance",
+"Venous capacitance",
+"Blood viscosity"
+],
+"a": 1,
+"e": "Pulse pressure (systolic minus diastolic) rises with larger stroke volume and with stiffer arteries. Elderly patients often have a wide pulse pressure from reduced aortic compliance. A narrow pulse pressure can signal falling stroke volume, for example in early haemorrhagic shock.",
+"p": "A narrowing pulse pressure can be an early sign of class II haemorrhage before systolic BP falls.",
+"m": "'Pulse pressure = how hard the heart kicks (SV) vs how stretchy the pipes are (compliance).'"
+},
+{
+"id": "phy-rs-012",
+"s": "Physiology",
+"t": "Respiratory",
+"q": "In the upright lung, which region has the highest V/Q ratio?",
+"o": [
+"Apex",
+"Base",
+"Hilum",
+"It is uniform throughout"
+],
+"a": 0,
+"e": "Both ventilation and perfusion increase towards the base, but perfusion increases much more steeply with gravity. The apex therefore has a high V/Q ratio (relatively over-ventilated) and the base a low V/Q ratio.",
+"p": "TB favours the apices partly because the high V/Q there means higher alveolar PO2.",
+"m": "'Apex = Air-rich; Base = Blood-rich.'"
+},
+{
+"id": "phy-rs-013",
+"s": "Physiology",
+"t": "Respiratory",
+"q": "Carbon monoxide poisoning causes tissue hypoxia despite a normal PaO2 mainly because CO:",
+"o": [
+"Reduces dissolved oxygen in plasma",
+"Binds haemoglobin with much higher affinity than O2 and shifts the curve left",
+"Blocks alveolar diffusion",
+"Stimulates hyperventilation"
+],
+"a": 1,
+"e": "CO binds haemoglobin about 200–250 times more avidly than O2, cutting oxygen-carrying capacity. It also shifts the dissociation curve left, so the remaining oxygen is released less readily. CO also inhibits cytochrome oxidase. PaO2 measures dissolved O2 and stays normal, and standard pulse oximetry reads falsely high.",
+"p": "Use co-oximetry for COHb; a normal SpO2 does not exclude CO poisoning.",
+"m": "'CO is a car thief: it steals the seat (haemoglobin) and won't let O2 out at the stop (left shift).'"
+},
+{
+"id": "phy-rn-008",
+"s": "Physiology",
+"t": "Renal",
+"q": "Renin is secreted by juxtaglomerular cells in response to:",
+"o": [
+"Increased afferent arteriolar pressure",
+"Reduced renal perfusion, low distal NaCl delivery and sympathetic stimulation",
+"High serum potassium",
+"Atrial stretch"
+],
+"a": 1,
+"e": "JG cells release renin when afferent arteriolar pressure falls (baroreceptor), when the macula densa senses low NaCl, and via beta-1 sympathetic stimulation. Renin converts angiotensinogen to angiotensin I, which ACE converts to angiotensin II.",
+"p": "",
+"m": "'Renin's three alarms: Low pressure, Low salt, Sympathetic shout.'"
+},
+{
+"id": "phy-rn-009",
+"s": "Physiology",
+"t": "Renal",
+"q": "Which acid is the major component of titratable acid excretion in urine?",
+"o": [
+"Ammonium",
+"Phosphate (H2PO4−)",
+"Carbonic acid",
+"Uric acid"
+],
+"a": 1,
+"e": "Titratable acid is H+ excreted bound to filtered buffers, mainly phosphate. Ammonium is not counted as titratable acid but is the larger and more adaptable route of acid excretion, increasing many-fold in chronic acidosis.",
+"p": "",
+"m": "'Titratable = phosphaTe; the big flexible route = ammoNium.'"
+},
+{
+"id": "phy-hm-006",
+"s": "Physiology",
+"t": "Haematology",
+"q": "Which protein is the main natural inhibitor of thrombin and factor Xa?",
+"o": [
+"Protein C",
+"Antithrombin",
+"Tissue factor pathway inhibitor",
+"Plasminogen"
+],
+"a": 1,
+"e": "Antithrombin inactivates thrombin and factor Xa (and IXa, XIa, XIIa), and heparin accelerates it. Protein C, with protein S, inactivates factors Va and VIIIa. Tissue factor pathway inhibitor blocks the TF–VIIa complex.",
+"p": "Antithrombin deficiency causes heparin resistance.",
+"m": "'Anti-THROMBIN does what it says on the tin.' Protein C 'Cuts the cofactors' (Va and VIIIa)."
+},
+{
+"id": "phy-cv-016",
+"s": "Physiology",
+"t": "Cardiovascular",
+"q": "Which ECG feature corresponds to ventricular repolarisation?",
+"o": [
+"P wave",
+"QRS complex",
+"T wave",
+"PR interval"
+],
+"a": 2,
+"e": "The P wave is atrial depolarisation, the QRS is ventricular depolarisation (and hides atrial repolarisation), and the T wave is ventricular repolarisation. The QT interval spans ventricular depolarisation plus repolarisation.",
+"p": "Peaked T waves are an early sign of hyperkalaemia.",
+"m": "'P = Pumping atria, QRS = Ventricles fire, T = Tidy-up (repolarise).'"
+},
+{
+"id": "pha-ag-003",
+"s": "Pharmacology",
+"t": "Analgesics & sedatives",
+"q": "NSAIDs can precipitate acute kidney injury in a dehydrated patient mainly because they:",
+"o": [
+"Cause direct tubular necrosis",
+"Block prostaglandin-mediated afferent arteriolar dilation",
+"Constrict the efferent arteriole",
+"Cause interstitial nephritis in all patients"
+],
+"a": 1,
+"e": "When renal perfusion falls, prostaglandins dilate the afferent arteriole to maintain GFR. NSAIDs block COX and remove this protection, so glomerular pressure drops. The risk is highest with volume depletion, heart failure, cirrhosis, or co-prescribed ACE inhibitors and diuretics.",
+"p": "",
+"m": "'Triple whammy': NSAID + ACE inhibitor/ARB + diuretic. NSAID shuts the in-door, ACEi opens the out-door, diuretic drains the tank."
+},
+{
+"id": "pha-ag-004",
+"s": "Pharmacology",
+"t": "Analgesics & sedatives",
+"q": "Codeine's analgesic effect depends largely on its conversion to morphine by which enzyme?",
+"o": [
+"CYP3A4",
+"CYP2D6",
+"CYP2E1",
+"UGT2B7"
+],
+"a": 1,
+"e": "Codeine is a prodrug. CYP2D6 converts about 5–10% to morphine. Poor metabolisers get little analgesia, while ultra-rapid metabolisers can develop opioid toxicity, which led to restrictions on codeine use in children.",
+"p": "Tramadol and oxycodone also rely partly on CYP2D6 for active metabolites.",
+"m": "'Codeine needs 2D6 to get Deep pain relief' — 'Code 2D6 to unlock morphine'."
+},
+{
+"id": "pha-ag-005",
+"s": "Pharmacology",
+"t": "Analgesics & sedatives",
+"q": "Naloxone reverses opioid effects by acting as a:",
+"o": [
+"Partial mu agonist",
+"Competitive mu-opioid receptor antagonist",
+"Non-competitive kappa antagonist",
+"GABA-A antagonist"
+],
+"a": 1,
+"e": "Naloxone competitively displaces opioids from mu receptors (and kappa and delta). Its effect lasts about 30–90 minutes, often shorter than the opioid's, so patients can re-sedate. Observe them, and repeat or infuse as needed.",
+"p": "Long-acting opioids like methadone outlast naloxone: watch for renarcotisation.",
+"m": "'NaLOXone LOCKS OUT opioids, but the lock only lasts an hour.'"
+},
+{
+"id": "pha-ag-006",
+"s": "Pharmacology",
+"t": "Analgesics & sedatives",
+"q": "Midazolam has a rapid onset after IV injection mainly because it is:",
+"o": [
+"Water-soluble at physiological pH and lipid-soluble in the body after ring closure",
+"Highly ionised in plasma",
+"Not protein-bound",
+"An active metabolite of diazepam"
+],
+"a": 0,
+"e": "Midazolam's imidazole ring is open at acidic pH (in the vial), making it water-soluble. At body pH the ring closes and it becomes highly lipid-soluble, so it crosses the blood–brain barrier quickly. It is metabolised by CYP3A4.",
+"p": "",
+"m": "'Midazolam is a shape-shifter: water-soluble in the vial, fat-soluble in you.'"
+},
+{
+"id": "pha-pd-004",
+"s": "Pharmacology",
+"t": "Pharmacodynamics",
+"q": "Tachyphylaxis refers to:",
+"o": [
+"Rapidly diminishing response to repeated doses of a drug",
+"Gradual tolerance over months",
+"A genetic inability to metabolise a drug",
+"An allergic reaction on first exposure"
+],
+"a": 0,
+"e": "Tachyphylaxis is acute tolerance after repeated doses over a short time, often due to depletion of mediators or receptor desensitisation. Examples include ephedrine (noradrenaline depletion) and repeated GTN dosing.",
+"p": "",
+"m": "'Tachy = fast': tachyphylaxis is fast-onset tolerance."
+},
+{
+"id": "pha-pd-005",
+"s": "Pharmacology",
+"t": "Pharmacodynamics",
+"q": "Potency refers to:",
+"o": [
+"The maximum effect a drug can produce",
+"The dose needed to produce a given effect",
+"Duration of action",
+"The ratio of toxic to effective dose"
+],
+"a": 1,
+"e": "Potency is the amount of drug needed for an effect (lower EC50 = more potent). Efficacy is the maximum achievable effect. Fentanyl is more potent than morphine, but both are full agonists with similar maximal efficacy.",
+"p": "",
+"m": "'Potency = how much you need; Efficacy = how high you can go.'"
+},
+{
+"id": "pha-rs-004",
+"s": "Pharmacology",
+"t": "Respiratory drugs",
+"q": "Corticosteroids help in asthma exacerbations mainly by:",
+"o": [
+"Immediately relaxing bronchial smooth muscle",
+"Reducing airway inflammation by altering gene transcription, with onset over hours",
+"Blocking muscarinic receptors",
+"Increasing mucus clearance directly"
+],
+"a": 1,
+"e": "Glucocorticoids bind intracellular receptors and suppress inflammatory gene transcription (cytokines, eosinophil recruitment) while upregulating beta-2 receptors. The clinical effect takes about 4–6 hours, so give them early.",
+"p": "",
+"m": "'Steroids are slow firefighters: they put out the fire (inflammation), but take hours to arrive.'"
+},
+{
+"id": "pha-rs-005",
+"s": "Pharmacology",
+"t": "Respiratory drugs",
+"q": "Theophylline toxicity is more likely when combined with:",
+"o": [
+"Rifampicin",
+"Ciprofloxacin",
+"Carbamazepine",
+"Smoking"
+],
+"a": 1,
+"e": "Theophylline is metabolised by CYP1A2. Ciprofloxacin and erythromycin inhibit it, raising levels. Smoking and rifampicin induce it, lowering levels. Theophylline has a narrow therapeutic index and causes seizures and arrhythmias in toxicity.",
+"p": "Stopping smoking abruptly can raise theophylline levels.",
+"m": "'Cipro Clamps clearance' — inhibitors push levels up."
+},
+{
+"id": "pha-tx-004",
+"s": "Pharmacology",
+"t": "Toxicology",
+"q": "Beta-blocker overdose causes refractory bradycardia and hypotension. High-dose insulin therapy is thought to help mainly by:",
+"o": [
+"Lowering potassium",
+"Improving myocardial carbohydrate uptake and inotropy",
+"Blocking calcium channels",
+"Increasing vagal tone"
+],
+"a": 1,
+"e": "In shock, the stressed myocardium shifts towards carbohydrate metabolism but becomes insulin resistant. High-dose insulin (with glucose) improves myocardial energy use and contractility. It is used in beta-blocker and calcium channel blocker poisoning under toxicology guidance.",
+"p": "",
+"m": "'Feed the starving heart sugar, with insulin as the key.'"
+},
+{
+"id": "pha-tx-005",
+"s": "Pharmacology",
+"t": "Toxicology",
+"q": "Activated charcoal does NOT effectively bind which of the following?",
+"o": [
+"Paracetamol",
+"Lithium",
+"Tricyclic antidepressants",
+"Carbamazepine"
+],
+"a": 1,
+"e": "Charcoal binds most large organic molecules but poorly binds metals and small ionised compounds. Agents it does not bind include lithium, iron, potassium, alcohols, and acids and alkalis. Whole bowel irrigation may be used for some of these.",
+"p": "",
+"m": "'Charcoal doesn't like PHAILS': Pesticides (some), Hydrocarbons, Acids/Alkalis/Alcohols, Iron, Lithium, Solvents."
+},
+{
+"id": "pha-tx-006",
+"s": "Pharmacology",
+"t": "Toxicology",
+"q": "Which antidote is used for methaemoglobinaemia?",
+"o": [
+"Hydroxocobalamin",
+"Methylene blue",
+"Flumazenil",
+"Fomepizole"
+],
+"a": 1,
+"e": "Methylene blue is reduced to leucomethylene blue via NADPH, which converts methaemoglobin (Fe3+) back to haemoglobin (Fe2+). It is ineffective or harmful in G6PD deficiency, where NADPH is lacking. Causes include dapsone, local anaesthetics like prilocaine and benzocaine, and nitrites.",
+"p": "Chocolate-brown blood and an SpO2 stuck near 85% suggest methaemoglobinaemia.",
+"m": "'Blue for Brown blood' — methylene blue fixes chocolate-brown methaemoglobin."
+},
+{
+"id": "pha-tx-007",
+"s": "Pharmacology",
+"t": "Toxicology",
+"q": "Toxic alcohol poisoning with methanol causes visual loss mainly due to accumulation of:",
+"o": [
+"Formaldehyde only",
+"Formic acid",
+"Oxalic acid",
+"Acetaldehyde"
+],
+"a": 1,
+"e": "Alcohol dehydrogenase converts methanol to formaldehyde, which is then converted to formic acid. Formic acid inhibits mitochondrial cytochrome oxidase in the optic nerve and retina. Ethylene glycol produces oxalate, causing renal failure. Fomepizole blocks alcohol dehydrogenase.",
+"p": "",
+"m": "'Methanol → Formic → eyes; Ethylene glycol → oxalate → kidneys.' 'Methanol makes you Mole-blind.'"
+},
+{
+"id": "pha-ns-005",
+"s": "Pharmacology",
+"t": "CNS drugs",
+"q": "Neuroleptic malignant syndrome is distinguished from serotonin syndrome mainly by:",
+"o": [
+"Rapid onset with clonus",
+"Slower onset with 'lead-pipe' rigidity and bradyreflexia",
+"Mydriasis",
+"Diarrhoea"
+],
+"a": 1,
+"e": "NMS follows dopamine antagonists, develops over days, and causes lead-pipe rigidity, hyperthermia, autonomic instability and reduced reflexes. Serotonin syndrome develops within hours, with clonus, hyperreflexia, mydriasis and diarrhoea.",
+"p": "",
+"m": "'NMS = Neuroleptic, Nasty slow, No reflexes (lead pipe). Serotonin = Speedy, Shaky clonus.'"
+},
+{
+"id": "pha-ns-006",
+"s": "Pharmacology",
+"t": "CNS drugs",
+"q": "Sodium valproate's main adverse effects of concern include:",
+"o": [
+"Gingival hypertrophy",
+"Hepatotoxicity, pancreatitis and teratogenicity",
+"Agranulocytosis",
+"Pulmonary fibrosis"
+],
+"a": 1,
+"e": "Valproate can cause hepatotoxicity (especially in young children), pancreatitis, hyperammonaemia, weight gain and tremor. It is highly teratogenic (neural tube defects and neurodevelopmental effects), so it is avoided in people who may become pregnant. Phenytoin causes gingival hypertrophy.",
+"p": "",
+"m": "'VALPROATE': Vomiting, Alopecia, Liver toxicity, Pancreatitis, Retention of fat (weight), Oedema, Anorexia, Tremor, Enzyme inhibitor (and teratogen)."
+},
+{
+"id": "pha-ns-007",
+"s": "Pharmacology",
+"t": "CNS drugs",
+"q": "Flumazenil is generally avoided in undifferentiated overdose because it may:",
+"o": [
+"Cause respiratory depression",
+"Precipitate seizures in benzodiazepine-dependent or mixed overdose patients",
+"Cause hyperkalaemia",
+"Prolong QT"
+],
+"a": 1,
+"e": "Flumazenil is a competitive benzodiazepine antagonist. In patients with chronic benzodiazepine use, or co-ingestion of proconvulsants like tricyclics, it can unmask seizures that are then hard to treat with benzodiazepines.",
+"p": "",
+"m": "'Flumazenil = pulling the fire blanket off' — whatever was smouldering (seizures) flares up."
+},
+{
+"id": "pha-en-001",
+"s": "Pharmacology",
+"t": "Endocrine drugs",
+"q": "Metformin lowers blood glucose mainly by:",
+"o": [
+"Stimulating insulin release",
+"Reducing hepatic gluconeogenesis",
+"Blocking glucose absorption",
+"Inhibiting SGLT2"
+],
+"a": 1,
+"e": "Metformin reduces hepatic glucose output, partly via AMPK activation and inhibition of mitochondrial glycerophosphate dehydrogenase, and improves insulin sensitivity. It does not cause hypoglycaemia on its own. Lactic acidosis is a rare risk, mainly with renal failure or shock.",
+"p": "",
+"m": "'Metformin tells the liver to stop making sugar.'"
+},
+{
+"id": "pha-en-002",
+"s": "Pharmacology",
+"t": "Endocrine drugs",
+"q": "Sulfonylureas cause hypoglycaemia because they:",
+"o": [
+"Inhibit hepatic gluconeogenesis",
+"Close ATP-sensitive K+ channels on beta cells, triggering insulin release",
+"Increase peripheral insulin sensitivity",
+"Block glucagon receptors"
+],
+"a": 1,
+"e": "Sulfonylureas bind the SUR1 subunit of the KATP channel and close it, depolarising beta cells and releasing insulin regardless of glucose level. Hypoglycaemia can be prolonged, especially with renal impairment. Octreotide suppresses insulin release in overdose.",
+"p": "",
+"m": "'Sulfonylureas shut the K door → beta cell fires → insulin floods out, even if sugar's low.'"
+},
+{
+"id": "pha-en-003",
+"s": "Pharmacology",
+"t": "Endocrine drugs",
+"q": "Hydrocortisone is preferred over dexamethasone in adrenal crisis because it:",
+"o": [
+"Has a longer half-life",
+"Has significant mineralocorticoid activity as well as glucocorticoid activity",
+"Is cheaper",
+"Does not suppress the HPA axis"
+],
+"a": 1,
+"e": "At high doses, hydrocortisone provides mineralocorticoid effect that dexamethasone lacks, which matters in primary adrenal insufficiency with salt wasting. Dexamethasone is purely glucocorticoid.",
+"p": "",
+"m": "'Hydrocortisone holds salt and sugar; Dex does sugar only.'"
+},
+{
+"id": "pha-an-009",
+"s": "Pharmacology",
+"t": "Anaesthetic agents",
+"q": "Nitrous oxide is contraindicated in a patient with a pneumothorax because it:",
+"o": [
+"Causes bronchospasm",
+"Diffuses into air-filled spaces faster than nitrogen leaves, expanding them",
+"Is a respiratory depressant",
+"Increases pulmonary vascular resistance only"
+],
+"a": 1,
+"e": "Nitrous oxide is about 30 times more soluble in blood than nitrogen. It enters closed gas spaces much faster than nitrogen can leave, so the space expands. This can worsen a pneumothorax, bowel obstruction, or air embolism.",
+"p": "",
+"m": "'N2O sneaks into air pockets and blows them up like a balloon.'"
+},
+{
+"id": "pha-am-008",
+"s": "Pharmacology",
+"t": "Antimicrobials",
+"q": "Clindamycin is added in toxin-mediated streptococcal infections because it:",
+"o": [
+"Has better penetration of bone only",
+"Inhibits bacterial protein synthesis, reducing toxin production",
+"Is bactericidal against all streptococci",
+"Neutralises circulating toxin"
+],
+"a": 1,
+"e": "Clindamycin binds the 50S ribosomal subunit and suppresses synthesis of bacterial toxins such as streptococcal pyrogenic exotoxins and TSST-1. It also works regardless of bacterial growth phase (avoiding the 'Eagle effect' seen with penicillin in large inocula).",
+"p": "",
+"m": "'Clindamycin cuts the toxin factory's power' — protein synthesis off, toxin off."
+},
+{
+"id": "pha-am-009",
+"s": "Pharmacology",
+"t": "Antimicrobials",
+"q": "Which is the main mechanism of MRSA resistance to beta-lactams?",
+"o": [
+"Beta-lactamase production only",
+"Altered penicillin-binding protein (PBP2a) encoded by mecA",
+"Efflux pumps",
+"Reduced porin channels"
+],
+"a": 1,
+"e": "The mecA gene encodes PBP2a, which has low affinity for most beta-lactams, so cell wall synthesis continues. Vancomycin, or newer agents like linezolid and daptomycin, are used instead. Ceftaroline is a beta-lactam that does bind PBP2a.",
+"p": "",
+"m": "'MRSA changed the lock (PBP2a), so the beta-lactam key no longer fits.'"
+},
+{
+"id": "pha-cv-012",
+"s": "Pharmacology",
+"t": "Cardiovascular drugs",
+"q": "ACE inhibitors cause a dry cough because they:",
+"o": [
+"Increase angiotensin II",
+"Reduce bradykinin breakdown",
+"Cause bronchospasm via beta-blockade",
+"Cause pulmonary fibrosis"
+],
+"a": 1,
+"e": "ACE also breaks down bradykinin. Inhibiting it lets bradykinin and substance P accumulate in the airways, causing cough in about 10% of patients, and rarely angioedema. ARBs do not block bradykinin breakdown, so they rarely cause cough.",
+"p": "",
+"m": "'ACE inhibitors = bradykinin builds up = Cough and swelling'. Switch to an ARB."
+},
+{
+"id": "pha-cv-013",
+"s": "Pharmacology",
+"t": "Cardiovascular drugs",
+"q": "Spironolactone causes hyperkalaemia because it:",
+"o": [
+"Blocks NKCC2",
+"Antagonises the mineralocorticoid receptor in the collecting duct",
+"Blocks Na+/K+ ATPase",
+"Inhibits renin"
+],
+"a": 1,
+"e": "Spironolactone blocks aldosterone at the mineralocorticoid receptor. ENaC activity falls, the lumen-negative potential drops, and potassium secretion is reduced. It also has antiandrogenic effects such as gynaecomastia.",
+"p": "",
+"m": "'Spironolactone: Spares K+, Swells the chest (gynaecomastia).'"
+},
+{
+"id": "ana-ab-007",
+"s": "Anatomy",
+"t": "Abdomen",
+"q": "The common bile duct and pancreatic duct usually open into the:",
+"o": [
+"First part of the duodenum",
+"Second part of the duodenum at the major duodenal papilla",
+"Third part of the duodenum",
+"Jejunum"
+],
+"a": 1,
+"e": "They usually join at the ampulla of Vater and open into the posteromedial wall of the second (descending) part of the duodenum. The opening is controlled by the sphincter of Oddi. A gallstone impacted here can cause both cholangitis and pancreatitis.",
+"p": "",
+"m": "'D2 is where the Drains (bile and pancreatic) Dump.'"
+},
+{
+"id": "ana-ab-008",
+"s": "Anatomy",
+"t": "Abdomen",
+"q": "Which structure forms the anterior boundary of the epiploic foramen (of Winslow)?",
+"o": [
+"IVC",
+"Hepatoduodenal ligament containing the portal triad",
+"Caudate lobe",
+"First part of the duodenum"
+],
+"a": 1,
+"e": "The free edge of the lesser omentum (hepatoduodenal ligament) carries the hepatic artery proper, portal vein and common bile duct. Compressing it (the Pringle manoeuvre) controls hepatic inflow during liver bleeding.",
+"p": "",
+"m": "Portal triad order in the ligament 'DAVe': Duct (right, anterior), Artery (left, anterior), Vein (posterior)."
+},
+{
+"id": "ana-ab-009",
+"s": "Anatomy",
+"t": "Abdomen",
+"q": "Portosystemic anastomoses that cause oesophageal varices in portal hypertension are between the left gastric vein and:",
+"o": [
+"Azygos (oesophageal) veins",
+"Superior rectal veins",
+"Paraumbilical veins",
+"Renal veins"
+],
+"a": 0,
+"e": "In portal hypertension, blood is shunted from the portal system to the systemic circulation at several sites. At the lower oesophagus, the left gastric vein connects with oesophageal tributaries of the azygos system. Other sites: rectal (superior with middle/inferior rectal), umbilical (caput medusae), and retroperitoneal.",
+"p": "",
+"m": "Portosystemic sites 'ROUP': Rectum, Oesophagus, Umbilicus, Posterior (retroperitoneum)."
+},
+{
+"id": "ana-pv-001",
+"s": "Anatomy",
+"t": "Pelvis and perineum",
+"q": "A pelvic ring fracture with significant bleeding most commonly bleeds from:",
+"o": [
+"The common iliac artery",
+"Pelvic venous plexus and cancellous bone",
+"The aorta",
+"The inferior epigastric artery"
+],
+"a": 1,
+"e": "About 80–90% of pelvic fracture bleeding comes from the presacral venous plexus and fractured bone surfaces. Arterial bleeding, often from branches of the internal iliac, is less common but may need angioembolisation. Binders reduce pelvic volume and help venous tamponade.",
+"p": "Apply the pelvic binder over the greater trochanters, not the iliac crests.",
+"m": "'Pelvic bleeding is mostly Veins and bone — Very Bony'. Binder over the Trochanters."
+},
+{
+"id": "ana-pv-002",
+"s": "Anatomy",
+"t": "Pelvis and perineum",
+"q": "The pudendal nerve leaves the pelvis through the:",
+"o": [
+"Obturator canal",
+"Greater sciatic foramen, then re-enters via the lesser sciatic foramen",
+"Inguinal canal",
+"Femoral canal"
+],
+"a": 1,
+"e": "The pudendal nerve (S2–S4) exits through the greater sciatic foramen below piriformis, hooks around the sacrospinous ligament near the ischial spine, and re-enters through the lesser sciatic foramen into the pudendal canal. It supplies the perineum and external anal and urethral sphincters.",
+"p": "",
+"m": "'S2, 3, 4 keeps the poo off the floor' — the pudendal nerve. It 'goes out the big door, comes back in the little door'."
+},
+{
+"id": "ana-pv-003",
+"s": "Anatomy",
+"t": "Pelvis and perineum",
+"q": "A urethral injury below the urogenital diaphragm (bulbar urethra) in a male typically causes extravasation of urine into the:",
+"o": [
+"Retroperitoneum",
+"Superficial perineal pouch, scrotum and anterior abdominal wall deep to Scarpa's fascia",
+"Peritoneal cavity",
+"Ischiorectal fossa only"
+],
+"a": 1,
+"e": "Colles' fascia is continuous with Scarpa's fascia and attaches to the fascia lata of the thigh. Urine from a bulbar urethral injury spreads into the scrotum, penis and lower abdominal wall but not into the thighs. Posterior (membranous) urethral injuries occur with pelvic fractures.",
+"p": "Blood at the meatus after trauma: avoid blind urethral catheterisation.",
+"m": "'Bulbar = Butterfly bruise' in the perineum; Colles' fascia stops it at the thigh."
+},
+{
+"id": "ana-ne-007",
+"s": "Anatomy",
+"t": "Neuroanatomy",
+"q": "A lesion of the optic chiasm (for example from a pituitary adenoma) typically causes:",
+"o": [
+"Monocular blindness",
+"Bitemporal hemianopia",
+"Homonymous hemianopia",
+"Central scotoma"
+],
+"a": 1,
+"e": "At the chiasm, nasal retinal fibres (carrying the temporal visual fields) cross. A midline compressing lesion damages them, causing loss of both temporal fields. Lesions behind the chiasm cause contralateral homonymous defects.",
+"p": "",
+"m": "'Pituitary pushes up the middle → loses the outside edges (Bitemporal = 'Blinkers').'"
+},
+{
+"id": "ana-ne-008",
+"s": "Anatomy",
+"t": "Neuroanatomy",
+"q": "In the brainstem, the oculomotor nerve (CN III) emerges from the:",
+"o": [
+"Medulla",
+"Pons",
+"Midbrain",
+"Cerebellum"
+],
+"a": 2,
+"e": "CN III and IV arise from the midbrain, CN V–VIII from the pons, and CN IX–XII from the medulla. CN IV is the only nerve that exits dorsally.",
+"p": "",
+"m": "'2-2-4-4': I–II above the brainstem, III–IV midbrain, V–VIII pons, IX–XII medulla."
+},
+{
+"id": "ana-ne-009",
+"s": "Anatomy",
+"t": "Neuroanatomy",
+"q": "A lesion of the left posterior cerebral artery typically causes:",
+"o": [
+"Right homonymous hemianopia with macular sparing",
+"Left leg weakness",
+"Expressive aphasia",
+"Bitemporal hemianopia"
+],
+"a": 0,
+"e": "The PCA supplies the occipital lobe. Occlusion causes a contralateral homonymous hemianopia, often with macular sparing because the occipital pole can receive collateral supply from the MCA.",
+"p": "",
+"m": "'Posterior = Picture (vision)'. Macular sparing because the 'MCA sends a backup line' to the pole."
+},
+{
+"id": "ana-ne-010",
+"s": "Anatomy",
+"t": "Neuroanatomy",
+"q": "Which part of the brain is responsible for coordination, and ipsilateral ataxia when damaged?",
+"o": [
+"Basal ganglia",
+"Cerebellum",
+"Thalamus",
+"Precentral gyrus"
+],
+"a": 1,
+"e": "Cerebellar hemisphere lesions cause ipsilateral limb ataxia, intention tremor, dysdiadochokinesia and past-pointing. Vermis lesions cause truncal ataxia. Basal ganglia lesions cause movement disorders such as parkinsonism.",
+"p": "",
+"m": "Cerebellar signs 'DANISH': Dysdiadochokinesia, Ataxia, Nystagmus, Intention tremor, Slurred speech, Hypotonia."
+},
+{
+"id": "ana-ul-011",
+"s": "Anatomy",
+"t": "Upper limb",
+"q": "The brachial plexus roots are formed by the anterior rami of:",
+"o": [
+"C3–C7",
+"C5–T1",
+"C6–T2",
+"T1–T3"
+],
+"a": 1,
+"e": "The brachial plexus is formed from C5 to T1 and is organised into roots, trunks, divisions, cords and branches. Upper trunk injuries (C5–C6, Erb's palsy) cause 'waiter's tip' posture; lower trunk injuries (C8–T1, Klumpke's) cause claw hand.",
+"p": "",
+"m": "'Randy Travis Drinks Cold Beer': Roots, Trunks, Divisions, Cords, Branches."
+},
+{
+"id": "ana-ul-012",
+"s": "Anatomy",
+"t": "Upper limb",
+"q": "A Colles' fracture involves the distal radius with:",
+"o": [
+"Volar angulation of the distal fragment",
+"Dorsal angulation and displacement of the distal fragment",
+"An ulnar shaft fracture",
+"A radial head dislocation"
+],
+"a": 1,
+"e": "A Colles' fracture follows a fall onto an outstretched hand and produces the 'dinner fork' deformity from dorsal displacement. A Smith's fracture is the reverse (volar displacement). Check the median nerve after these fractures.",
+"p": "",
+"m": "'Colles' = Collapse backwards (dorsal) — dinner fork; Smith = Spade (volar).'"
+},
+{
+"id": "ana-ul-013",
+"s": "Anatomy",
+"t": "Upper limb",
+"q": "A Monteggia fracture-dislocation is:",
+"o": [
+"A fracture of the radial shaft with dislocation of the distal radioulnar joint",
+"A fracture of the proximal ulna with dislocation of the radial head",
+"A bilateral distal radius fracture",
+"A scaphoid fracture with lunate dislocation"
+],
+"a": 1,
+"e": "Monteggia: proximal ulna fracture plus radial head dislocation. Galeazzi: distal radial shaft fracture plus distal radioulnar joint dislocation. Image the joints above and below any forearm shaft fracture.",
+"p": "",
+"m": "'MUGR': Monteggia = Ulna fracture; Galeazzi = Radius fracture. Or 'GRUesome Monteggia'."
+},
+{
+"id": "ana-ll-009",
+"s": "Anatomy",
+"t": "Lower limb",
+"q": "Which nerve supplies sensation to the first web space of the foot?",
+"o": [
+"Superficial fibular",
+"Deep fibular",
+"Sural",
+"Saphenous"
+],
+"a": 1,
+"e": "The deep fibular nerve supplies sensation to the first web space between the big and second toes. The superficial fibular supplies most of the dorsum of the foot, the sural nerve the lateral foot, and the saphenous nerve the medial ankle.",
+"p": "Early numbness in the first web space is a sign of anterior compartment syndrome.",
+"m": "'Deep in the web' — deep fibular nerve supplies the first web space."
+},
+{
+"id": "ana-ll-010",
+"s": "Anatomy",
+"t": "Lower limb",
+"q": "The Achilles tendon is formed by the combined tendons of:",
+"o": [
+"Tibialis posterior and soleus",
+"Gastrocnemius and soleus",
+"Plantaris and tibialis anterior",
+"Peroneus longus and brevis"
+],
+"a": 1,
+"e": "Gastrocnemius and soleus form the calcaneal tendon, inserting on the calcaneal tuberosity. Simmonds' (Thompson's) test squeezes the calf: absent plantarflexion suggests rupture.",
+"p": "",
+"m": "'Achilles' calf = Gastroc + Soleus — the triceps surae (three heads).'"
+},
+{
+"id": "ana-th-008",
+"s": "Anatomy",
+"t": "Thorax",
+"q": "In the mediastinum, the left recurrent laryngeal nerve hooks under the:",
+"o": [
+"Left subclavian artery",
+"Arch of the aorta (ligamentum arteriosum)",
+"Pulmonary trunk",
+"Left main bronchus"
+],
+"a": 1,
+"e": "The left recurrent laryngeal nerve loops under the aortic arch by the ligamentum arteriosum. The right one hooks under the right subclavian artery. Aortic arch aneurysms, mediastinal tumours or a large left atrium can compress it, causing hoarseness.",
+"p": "",
+"m": "'Left loops low (under the aorta), Right rises earlier (under the subclavian).'"
+},
+{
+"id": "ana-th-009",
+"s": "Anatomy",
+"t": "Thorax",
+"q": "The left anterior descending artery mainly supplies:",
+"o": [
+"The inferior wall",
+"The anterior wall and anterior two-thirds of the septum",
+"The posterior wall",
+"The right ventricle only"
+],
+"a": 1,
+"e": "The LAD supplies the anterior LV wall, the apex and the anterior two-thirds of the interventricular septum. Proximal LAD occlusion ('widowmaker') gives anterior ST elevation (V1–V4) and can cause heart failure and conduction blocks.",
+"p": "",
+"m": "'LAD = Lots of Anterior Damage' (V1–V4)."
+},
+{
+"id": "ana-hn-008",
+"s": "Anatomy",
+"t": "Head and neck",
+"q": "Epistaxis from Kiesselbach's (Little's) area arises in the:",
+"o": [
+"Posterior nasal cavity",
+"Anterior nasal septum",
+"Inferior turbinate",
+"Sphenoid sinus"
+],
+"a": 1,
+"e": "Little's area on the anterior septum is where branches of the anterior ethmoidal, sphenopalatine, greater palatine and superior labial arteries meet. It is the source of most nosebleeds and is usually controlled with direct pressure. Posterior bleeds come from the sphenopalatine artery.",
+"p": "Pinch the soft part of the nose for 10–15 minutes, leaning forward.",
+"m": "'Kiesselbach = Kiss in front' — the anterior septum where four arteries meet."
+},
+{
+"id": "ana-hn-009",
+"s": "Anatomy",
+"t": "Head and neck",
+"q": "Which muscle protrudes the tongue and is tested by asking the patient to stick out the tongue (CN XII)?",
+"o": [
+"Hyoglossus",
+"Genioglossus",
+"Styloglossus",
+"Palatoglossus"
+],
+"a": 1,
+"e": "Genioglossus protrudes the tongue. With a hypoglossal nerve lesion, the tongue deviates towards the side of the lesion, because the intact side pushes it over. Palatoglossus is supplied by the vagus.",
+"p": "",
+"m": "'Tongue Licks the Lesion': deviates towards the weak side."
+},
+{
+"id": "ana-hn-010",
+"s": "Anatomy",
+"t": "Head and neck",
+"q": "The trigeminal nerve's mandibular division exits the skull through the:",
+"o": [
+"Foramen rotundum",
+"Foramen ovale",
+"Superior orbital fissure",
+"Foramen spinosum"
+],
+"a": 1,
+"e": "V1 exits via the superior orbital fissure, V2 via foramen rotundum, and V3 via foramen ovale. The middle meningeal artery passes through foramen spinosum.",
+"p": "",
+"m": "'Standing Room Only' for V1, V2, V3: Superior orbital fissure, Rotundum, Ovale."
+},
+{
+"id": "ana-bk-001",
+"s": "Anatomy",
+"t": "Spine and back",
+"q": "A central L4/5 disc herniation compressing the cauda equina may present with:",
+"o": [
+"Isolated wrist drop",
+"Saddle anaesthesia, urinary retention and bilateral leg symptoms",
+"Horner syndrome",
+"Brown-Séquard syndrome"
+],
+"a": 1,
+"e": "Cauda equina syndrome causes saddle anaesthesia, bladder dysfunction (retention with overflow), bowel dysfunction, reduced anal tone and bilateral sciatica. It needs urgent MRI and surgical decompression.",
+"p": "Check post-void residual and perianal sensation in red-flag back pain.",
+"m": "'Cauda equina = horse's tail; check where the saddle sits' — saddle anaesthesia."
+},
+{
+"id": "ana-bk-002",
+"s": "Anatomy",
+"t": "Spine and back",
+"q": "An L5 radiculopathy typically causes weakness of:",
+"o": [
+"Ankle plantarflexion",
+"Great toe extension (extensor hallucis longus)",
+"Knee extension",
+"Hip adduction"
+],
+"a": 1,
+"e": "L5 roots supply extensor hallucis longus and ankle dorsiflexion. They give sensory loss over the dorsum of the foot and great toe. S1 affects plantarflexion and the ankle reflex. L4 affects knee extension and the knee reflex.",
+"p": "",
+"m": "Reflexes: 'S1–2 buckle my shoe (ankle), L3–4 kick the door (knee), C5–6 pick up sticks (biceps), C7–8 lay them straight (triceps).'"
+},
+{
+"id": "ana-bk-003",
+"s": "Anatomy",
+"t": "Spine and back",
+"q": "Which vertebra has a dens (odontoid process)?",
+"o": [
+"C1 (atlas)",
+"C2 (axis)",
+"C7",
+"T1"
+],
+"a": 1,
+"e": "The dens of C2 projects up into the ring of C1, held by the transverse ligament, and forms the pivot for rotation. Dens fractures and transverse ligament rupture are unstable injuries. C1 has no vertebral body.",
+"p": "",
+"m": "'Atlas holds the head (yes nod), Axis rotates (no shake) on its dens.'"
+},
+{
+"id": "pat-hm-005",
+"s": "Pathology",
+"t": "Haematological pathology",
+"q": "A sickle cell crisis is triggered by polymerisation of HbS when it is:",
+"o": [
+"Oxygenated",
+"Deoxygenated",
+"Glycated",
+"Bound to CO"
+],
+"a": 1,
+"e": "HbS has a valine substituted for glutamate at position 6 of the beta chain. When deoxygenated, it polymerises into rigid fibres that distort red cells. Hypoxia, acidosis, dehydration, cold and infection all promote sickling and vaso-occlusion.",
+"p": "",
+"m": "'Sickle when Starved of oxygen.' Triggers 'HAD Cold Infection': Hypoxia, Acidosis, Dehydration, Cold, Infection."
+},
+{
+"id": "pat-hm-006",
+"s": "Pathology",
+"t": "Haematological pathology",
+"q": "Which finding is characteristic of haemophilia A?",
+"o": [
+"Prolonged PT, normal APTT",
+"Prolonged APTT, normal PT, low factor VIII",
+"Low platelets",
+"Prolonged bleeding time only"
+],
+"a": 1,
+"e": "Haemophilia A is X-linked factor VIII deficiency. Factor VIII is in the intrinsic pathway, so the APTT is prolonged while the PT and platelets are normal. It presents with deep bleeding into joints and muscles. Haemophilia B is factor IX deficiency.",
+"p": "",
+"m": "'A for eight (VIII), B for nine (IX) — both prolong the APTT (intrinsic: 'APTT is for the In-crowd: XII, XI, IX, VIII').'"
+},
+{
+"id": "pat-hm-007",
+"s": "Pathology",
+"t": "Haematological pathology",
+"q": "Immune thrombocytopenic purpura (ITP) is caused by:",
+"o": [
+"Bone marrow failure",
+"Autoantibodies against platelet glycoproteins causing splenic destruction",
+"Consumption in DIC",
+"Heparin exposure"
+],
+"a": 1,
+"e": "In ITP, IgG autoantibodies (often against GP IIb/IIIa) coat platelets, which are cleared by splenic macrophages. Marrow megakaryocytes are normal or increased. Isolated thrombocytopenia with an otherwise normal blood film is typical.",
+"p": "",
+"m": "'ITP = Immune Takes Platelets' — the spleen eats antibody-coated platelets."
+},
+{
+"id": "pat-hm-008",
+"s": "Pathology",
+"t": "Haematological pathology",
+"q": "Which is the most common inherited thrombophilia in people of European ancestry?",
+"o": [
+"Antithrombin deficiency",
+"Factor V Leiden",
+"Protein C deficiency",
+"Prothrombin gene mutation"
+],
+"a": 1,
+"e": "Factor V Leiden makes factor V resistant to inactivation by activated protein C, increasing the risk of venous thrombosis. It is present in about 5% of people of European descent. Antithrombin deficiency is rarer but carries a higher risk.",
+"p": "",
+"m": "'Factor V Leiden = factor V Lingers' — protein C can't switch it off."
+},
+{
+"id": "pat-ne-006",
+"s": "Pathology",
+"t": "Neoplasia",
+"q": "Which tumour marker is most associated with hepatocellular carcinoma?",
+"o": [
+"CEA",
+"Alpha-fetoprotein",
+"CA-125",
+"PSA"
+],
+"a": 1,
+"e": "AFP is raised in HCC and in non-seminomatous germ cell tumours. CEA is linked with colorectal cancer, CA-125 with ovarian cancer, CA 19-9 with pancreatic cancer, and PSA with prostate cancer. Markers are used mainly for monitoring, not screening.",
+"p": "",
+"m": "'AFP = A Faulty Protein from the liver (and testicles).' CEA = Colon, CA-125 = Ovary, CA 19-9 = Pancreas, PSA = Prostate."
+},
+{
+"id": "pat-ne-007",
+"s": "Pathology",
+"t": "Neoplasia",
+"q": "Which bones are the most common site of metastatic spread from prostate cancer, often appearing sclerotic on X-ray?",
+"o": [
+"Skull",
+"Axial skeleton, especially the spine and pelvis",
+"Hands and feet",
+"Long bone diaphyses only"
+],
+"a": 1,
+"e": "Prostate cancer often spreads to the axial skeleton through Batson's valveless vertebral venous plexus, and the lesions are typically osteoblastic (sclerotic). Breast, lung, thyroid and kidney cancers also commonly metastasise to bone, usually as lytic lesions.",
+"p": "",
+"m": "Bone metastasis sources 'PB KTL' — 'Lead (Pb) Kettle': Prostate, Breast, Kidney, Thyroid, Lung. Prostate = Plus (blastic)."
+},
+{
+"id": "pat-ne-008",
+"s": "Pathology",
+"t": "Neoplasia",
+"q": "Neutropenic fever after chemotherapy is defined by fever plus a neutrophil count below:",
+"o": [
+"5.0 × 10⁹/L",
+"2.0 × 10⁹/L",
+"1.0 × 10⁹/L",
+"0.5 × 10⁹/L (or expected to fall below it)"
+],
+"a": 3,
+"e": "Febrile neutropenia is fever (single temperature ≥38.3 °C, or ≥38.0 °C sustained) with neutrophils below 0.5 × 10⁹/L or expected to fall below it. It is a medical emergency: give broad-spectrum IV antibiotics within 60 minutes of presentation.",
+"p": "",
+"m": "'Half a billion' — below 0.5 is the danger line. 'Antibiotics within the hour.'"
+},
+{
+"id": "pat-ci-007",
+"s": "Pathology",
+"t": "Cell injury",
+"q": "Which pattern of necrosis is seen in acute pancreatitis?",
+"o": [
+"Caseous",
+"Fat necrosis",
+"Fibrinoid",
+"Gangrenous"
+],
+"a": 1,
+"e": "Released lipases digest fat, and the freed fatty acids combine with calcium to form chalky white deposits (saponification). This can lower serum calcium. Fibrinoid necrosis occurs in vessel walls in vasculitis and malignant hypertension.",
+"p": "",
+"m": "'Pancreatitis makes soap' — saponification uses up calcium."
+},
+{
+"id": "pat-ci-008",
+"s": "Pathology",
+"t": "Cell injury",
+"q": "Cellular atrophy is best described as:",
+"o": [
+"Increase in cell size",
+"Decrease in cell size and function in response to reduced demand or supply",
+"Replacement of one cell type by another",
+"Disordered growth"
+],
+"a": 1,
+"e": "Atrophy follows disuse, denervation, reduced blood supply, poor nutrition, loss of hormonal stimulation, or ageing. Cells reduce their structural components through autophagy and the ubiquitin–proteasome pathway.",
+"p": "",
+"m": "'Atrophy = A-trophy = no trophy, the muscle shrinks without use.'"
+},
+{
+"id": "pat-in-007",
+"s": "Pathology",
+"t": "Inflammation",
+"q": "The cardinal signs of acute inflammation include all of the following EXCEPT:",
+"o": [
+"Rubor",
+"Calor",
+"Fibrosis",
+"Loss of function"
+],
+"a": 2,
+"e": "Celsus's four signs are rubor (redness), calor (heat), tumor (swelling) and dolor (pain); Virchow added functio laesa (loss of function). Fibrosis is a feature of chronic inflammation and healing.",
+"p": "",
+"m": "'Red, Hot, Swollen, Sore, and it doesn't work' — Rubor, Calor, Tumor, Dolor, Functio laesa."
+},
+{
+"id": "pat-in-008",
+"s": "Pathology",
+"t": "Inflammation",
+"q": "Pus consists mainly of:",
+"o": [
+"Lymphocytes and plasma cells",
+"Dead and living neutrophils, necrotic debris and bacteria",
+"Fibrin alone",
+"Eosinophils"
+],
+"a": 1,
+"e": "Pus is a purulent exudate rich in neutrophils, liquefied tissue and organisms. Pyogenic organisms like S. aureus produce it. An abscess is a walled-off collection, which antibiotics penetrate poorly, so drainage is the key treatment.",
+"p": "",
+"m": "'Pus = Polymorphs (neutrophils) Under Siege.' 'Where there's pus, let it out.'"
+},
+{
+"id": "pat-in-009",
+"s": "Pathology",
+"t": "Inflammation",
+"q": "Which cytokine is the main endogenous pyrogen acting on the hypothalamus?",
+"o": [
+"Interleukin-10",
+"Interleukin-1 (with IL-6 and TNF)",
+"Interferon-gamma",
+"Interleukin-4"
+],
+"a": 1,
+"e": "IL-1, IL-6 and TNF-alpha act on the hypothalamus, inducing COX-2 and prostaglandin E2 production, which raises the set point. NSAIDs and paracetamol reduce fever by blocking prostaglandin synthesis.",
+"p": "",
+"m": "'Fever's hot trio: IL-1, IL-6, TNF' → PGE2 → hypothalamus turns up the thermostat."
+},
+{
+"id": "pat-im-007",
+"s": "Pathology",
+"t": "Immunology",
+"q": "In anaphylaxis, serum mast cell tryptase is useful because it:",
+"o": [
+"Rises within minutes and peaks around 1–2 hours, supporting the diagnosis after the event",
+"Is diagnostic of food allergy",
+"Remains raised for weeks",
+"Is specific to drug reactions"
+],
+"a": 0,
+"e": "Tryptase is released from mast cell granules, peaks about 1–2 hours after onset, and returns to baseline within about 24 hours. A raised level supports mast cell activation, though a normal level does not exclude anaphylaxis, especially food-induced reactions. A baseline sample later helps interpretation.",
+"p": "Take tryptase samples, but never delay adrenaline to do so.",
+"m": "'Tryptase Tells the tale later' — peaks at 1–2 h, gone by 24 h."
+},
+{
+"id": "pat-im-008",
+"s": "Pathology",
+"t": "Immunology",
+"q": "Which cell type is primarily depleted in HIV infection?",
+"o": [
+"CD8+ T cells",
+"CD4+ T helper cells",
+"B cells",
+"Neutrophils"
+],
+"a": 1,
+"e": "HIV binds CD4 using CCR5 or CXCR4 co-receptors, infecting and depleting CD4+ T cells. Opportunistic infections rise as the count falls, for example Pneumocystis pneumonia below 200 cells/µL.",
+"p": "",
+"m": "'HIV hits Helpers (CD4).' 'PCP under 200, Toxo and Crypto under 100, CMV and MAC under 50.'"
+},
+{
+"id": "pat-im-009",
+"s": "Pathology",
+"t": "Immunology",
+"q": "A positive anti-dsDNA antibody is most specific for:",
+"o": [
+"Rheumatoid arthritis",
+"Systemic lupus erythematosus",
+"Sjögren syndrome",
+"Systemic sclerosis"
+],
+"a": 1,
+"e": "ANA is sensitive but not specific for SLE. Anti-dsDNA and anti-Smith are highly specific, and anti-dsDNA levels track disease activity, especially lupus nephritis. Anti-CCP is specific for rheumatoid arthritis.",
+"p": "",
+"m": "'Double-stranded DNA = Definitely lupus'; 'ANA Answers maybe'."
+},
+{
+"id": "pat-hd-009",
+"s": "Pathology",
+"t": "Haemodynamics",
+"q": "Cardiogenic shock is characterised haemodynamically by:",
+"o": [
+"High cardiac output, low SVR",
+"Low cardiac output, high SVR, high filling pressures",
+"Low cardiac output, low filling pressures",
+"Normal cardiac output"
+],
+"a": 1,
+"e": "In cardiogenic shock, pump failure lowers cardiac output; reflex vasoconstriction raises SVR, and filling pressures (PCWP, CVP) rise. Hypovolaemic shock also has low output and high SVR but low filling pressures. Distributive shock has low SVR.",
+"p": "",
+"m": "'Cold and wet = cardiogenic' (low output, congested). 'Cold and dry = hypovolaemic', 'Warm = distributive'."
+},
+{
+"id": "pat-hd-010",
+"s": "Pathology",
+"t": "Haemodynamics",
+"q": "Infarcts in the lung are often haemorrhagic (red) rather than pale because:",
+"o": [
+"The lung has no collateral supply",
+"The lung has a dual blood supply (pulmonary and bronchial) and loose tissue",
+"Lungs are always infected",
+"Pulmonary arteries are end arteries"
+],
+"a": 1,
+"e": "Red infarcts occur in loose tissues with dual or collateral circulation (lung, gut) or after venous occlusion and reperfusion. White (pale) infarcts occur in solid organs with end-arterial supply (heart, spleen, kidney).",
+"p": "",
+"m": "'Red in the Lung and Loops (gut); White in solid organs (heart, spleen, kidney).'"
+},
+{
+"id": "pat-mi-010",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "Which organism is the most common cause of urinary tract infection?",
+"o": [
+"Proteus mirabilis",
+"Escherichia coli",
+"Klebsiella pneumoniae",
+"Enterococcus faecalis"
+],
+"a": 1,
+"e": "Uropathogenic E. coli cause about 75–90% of community-acquired UTIs, using fimbriae to adhere to uroepithelium. Proteus produces urease, alkalinising urine and promoting struvite stones. Staphylococcus saprophyticus is common in young sexually active women.",
+"p": "",
+"m": "UTI organisms 'KEEPS': Klebsiella, E. coli, Enterococcus, Proteus, S. saprophyticus. E. coli is the king."
+},
+{
+"id": "pat-mi-011",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "Which organism is acid-fast on Ziehl–Neelsen staining?",
+"o": [
+"Staphylococcus aureus",
+"Mycobacterium tuberculosis",
+"Escherichia coli",
+"Candida albicans"
+],
+"a": 1,
+"e": "Mycobacteria have mycolic acid–rich cell walls that retain carbol fuchsin despite acid-alcohol decolourisation. They stain poorly with Gram stain. Nocardia is weakly acid-fast.",
+"p": "",
+"m": "'Mycolic acid makes Mycobacteria acid-fast' — they 'hold the red tight'."
+},
+{
+"id": "pat-mi-012",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "Herpes zoster (shingles) results from reactivation of varicella-zoster virus latent in:",
+"o": [
+"Skin keratinocytes",
+"Dorsal root and cranial nerve sensory ganglia",
+"Lymph nodes",
+"The liver"
+],
+"a": 1,
+"e": "After chickenpox, VZV stays latent in sensory ganglia. Reactivation, often with age or immunosuppression, travels down the sensory nerve to cause a painful, dermatomal vesicular rash. Hutchinson's sign (vesicles on the nose tip) suggests ophthalmic involvement via the nasociliary nerve.",
+"p": "Vesicles on the nose tip warrant urgent ophthalmology review.",
+"m": "'Zoster hides in the Ganglia, rides out along one dermatome' — never crosses the midline."
+},
+{
+"id": "pat-mi-013",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "The bite of which animal is classically associated with Pasteurella multocida infection?",
+"o": [
+"Human",
+"Cat or dog",
+"Bat",
+"Snake"
+],
+"a": 1,
+"e": "Pasteurella multocida is a Gram-negative coccobacillus in the mouths of cats and dogs. Infection develops rapidly (within 24 hours) with cellulitis. Capnocytophaga canimorsus from dog bites is dangerous in asplenic patients. Amoxicillin–clavulanate covers the usual bite organisms.",
+"p": "Cat bites are deep punctures with high infection rates; consider early prophylaxis.",
+"m": "'Pasteurella = Pets' (cats and dogs) — 'Paws and jaws'."
+},
+{
+"id": "pat-mi-014",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "In Australia, Australian bat lyssavirus is transmitted mainly through:",
+"o": [
+"Mosquito bites",
+"Bites or scratches from bats",
+"Contaminated water",
+"Tick bites"
+],
+"a": 1,
+"e": "ABLV is a rabies-like virus carried by Australian bats. Transmission is through bites or scratches. Infection is almost always fatal once symptomatic, so post-exposure prophylaxis (wound care, rabies vaccine, and immunoglobulin if not previously vaccinated) is essential.",
+"p": "Any bat bite or scratch in Australia needs post-exposure prophylaxis.",
+"m": "'Bat bite = Big trouble': wash, vaccinate, immunoglobulin."
+},
+{
+"id": "pat-ne-009",
+"s": "Pathology",
+"t": "Neoplasia",
+"q": "Spinal cord compression from metastatic cancer most often involves which region of the spine?",
+"o": [
+"Cervical",
+"Thoracic",
+"Lumbar",
+"Sacral"
+],
+"a": 1,
+"e": "About 60–70% of malignant cord compression occurs in the thoracic spine, which is the longest segment and has a narrow canal. Back pain usually precedes neurological deficits. Give high-dose dexamethasone and arrange urgent MRI of the whole spine.",
+"p": "",
+"m": "'Thoracic is Tight and long' — the commonest site of malignant cord compression."
 }
 ]
 }
