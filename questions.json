@@ -1,6 +1,6 @@
 {
-"version": 4,
-"updated": "2026-12-12",
+"version": 5,
+"updated": "2026-12-13",
 "questions": [
 {
 "id": "phy-cv-001",
@@ -4481,6 +4481,598 @@
 "e": "About 60–70% of malignant cord compression occurs in the thoracic spine, which is the longest segment and has a narrow canal. Back pain usually precedes neurological deficits. Give high-dose dexamethasone and arrange urgent MRI of the whole spine.",
 "p": "",
 "m": "'Thoracic is Tight and long' — the commonest site of malignant cord compression."
+},
+{
+"id": "phy-mu-001",
+"s": "Physiology",
+"t": "Muscle",
+"q": "In skeletal muscle, calcium triggers contraction by binding to:",
+"o": [
+"Calmodulin",
+"Troponin C",
+"Myosin light chain kinase",
+"Tropomyosin directly"
+],
+"a": 1,
+"e": "Calcium released from the sarcoplasmic reticulum binds troponin C, which shifts tropomyosin off the myosin-binding sites on actin so cross-bridges can form. In smooth muscle, calcium binds calmodulin, which activates myosin light chain kinase.",
+"p": "",
+"m": "'Skeletal = Troponin (T for Twitch); Smooth = Calmodulin (C for Calm).'"
+},
+{
+"id": "phy-mu-002",
+"s": "Physiology",
+"t": "Muscle",
+"q": "In skeletal muscle excitation–contraction coupling, the dihydropyridine receptor in the T-tubule is mechanically linked to the:",
+"o": [
+"Ryanodine receptor (RYR1) on the sarcoplasmic reticulum",
+"Nicotinic acetylcholine receptor",
+"SERCA pump",
+"Na+/Ca2+ exchanger"
+],
+"a": 0,
+"e": "Depolarisation of the T-tubule changes the shape of the DHP receptor (a voltage sensor), which physically opens RYR1 and releases SR calcium. In cardiac muscle, calcium entering through L-type channels triggers RYR2 (calcium-induced calcium release).",
+"p": "",
+"m": "'Skeletal = mechanical handshake (DHP–RYR1); Cardiac = calcium knocks (Ca-induced Ca release).'"
+},
+{
+"id": "phy-mu-003",
+"s": "Physiology",
+"t": "Muscle",
+"q": "Rigor mortis occurs because:",
+"o": [
+"Calcium is removed from the cytoplasm",
+"ATP is depleted, so myosin cannot detach from actin",
+"Acetylcholine accumulates",
+"Troponin degrades"
+],
+"a": 1,
+"e": "ATP binding is needed to release the myosin head from actin. After death, ATP runs out and cross-bridges stay locked, causing stiffness. It resolves as proteins break down.",
+"p": "",
+"m": "'ATP is the release button: no ATP, no letting go.'"
+},
+{
+"id": "phy-mu-004",
+"s": "Physiology",
+"t": "Muscle",
+"q": "Which feature distinguishes cardiac from skeletal muscle?",
+"o": [
+"Cardiac muscle can be tetanised",
+"Cardiac muscle has a long refractory period preventing tetany",
+"Skeletal muscle has gap junctions",
+"Skeletal muscle requires extracellular calcium for each contraction"
+],
+"a": 1,
+"e": "The cardiac action potential plateau gives a refractory period almost as long as the contraction, so summation and tetany cannot occur and the heart can refill. Cardiac cells connect through gap junctions in intercalated discs and form a functional syncytium.",
+"p": "",
+"m": "'The heart can't hold a cramp' — its long plateau keeps it from tetany."
+},
+{
+"id": "phy-fl-001",
+"s": "Physiology",
+"t": "Body fluids & electrolytes",
+"q": "In a 70 kg adult man, total body water is approximately:",
+"o": [
+"14 L",
+"28 L",
+"42 L",
+"56 L"
+],
+"a": 2,
+"e": "Total body water is about 60% of body weight in adult men (about 42 L). Two-thirds is intracellular (about 28 L) and one-third extracellular (about 14 L). Of the extracellular fluid, about three-quarters is interstitial and one-quarter is plasma (about 3–3.5 L).",
+"p": "",
+"m": "'60-40-20': 60% water, 40% intracellular, 20% extracellular (of body weight). Plasma is about a quarter of that 20%."
+},
+{
+"id": "phy-fl-002",
+"s": "Physiology",
+"t": "Body fluids & electrolytes",
+"q": "After infusing 1 L of 5% glucose, roughly how much remains in the intravascular space once the glucose is metabolised?",
+"o": [
+"About 1000 mL",
+"About 700 mL",
+"About 250 mL",
+"About 80 mL"
+],
+"a": 3,
+"e": "Once glucose is metabolised, the infusion behaves as free water and distributes through total body water. Plasma is about 1/12 of total body water, so only about 80 mL stays intravascular. Isotonic saline stays extracellular, with about 250 mL (a quarter) in plasma.",
+"p": "5% glucose is a water replacement, not a volume resuscitation fluid.",
+"m": "'Glucose goes everywhere (TBW, 1/12 stays); saline stays outside cells (ECF, 1/4 stays).'"
+},
+{
+"id": "phy-fl-003",
+"s": "Physiology",
+"t": "Body fluids & electrolytes",
+"q": "Rapid correction of chronic hyponatraemia risks osmotic demyelination mainly because:",
+"o": [
+"Brain cells have adapted by losing osmolytes and cannot reaccumulate them quickly",
+"Sodium is directly neurotoxic",
+"Cerebral oedema worsens",
+"Potassium shifts out of neurons"
+],
+"a": 0,
+"e": "In chronic hyponatraemia, brain cells shed solutes (potassium and organic osmolytes) to avoid swelling. If serum sodium rises too fast, water leaves the cells faster than osmolytes can be restored, causing shrinkage and demyelination, especially in the pons.",
+"p": "Limit correction in chronic hyponatraemia; acute symptomatic cases need prompt treatment.",
+"m": "'From low to high, the pons will fry' — correct chronic hyponatraemia slowly."
+},
+{
+"id": "phy-fl-004",
+"s": "Physiology",
+"t": "Body fluids & electrolytes",
+"q": "Hypomagnesaemia makes hypokalaemia hard to correct because magnesium deficiency:",
+"o": [
+"Increases potassium absorption in the gut",
+"Increases renal potassium wasting via ROMK channels",
+"Shifts potassium into cells permanently",
+"Reduces aldosterone"
+],
+"a": 1,
+"e": "Intracellular magnesium normally blocks ROMK channels in the distal nephron. When magnesium is low, potassium leaks into the urine and K+ replacement fails until magnesium is replaced.",
+"p": "Check and replace magnesium in refractory hypokalaemia.",
+"m": "'Magnesium is the plug in the K+ drain.'"
+},
+{
+"id": "phy-fl-005",
+"s": "Physiology",
+"t": "Body fluids & electrolytes",
+"q": "Calculated serum osmolality is approximately:",
+"o": [
+"Na + K + urea",
+"2 × Na + glucose + urea (mmol/L)",
+"Na + Cl + HCO3",
+"2 × (Na + K)"
+],
+"a": 1,
+"e": "Calculated osmolality ≈ 2 × Na + glucose + urea (all in mmol/L). An osmolar gap (measured minus calculated) above about 10 suggests unmeasured osmoles such as ethanol, methanol or ethylene glycol.",
+"p": "",
+"m": "'2 Salts, Sugar and Urea' — '2 × Na + G + U'."
+},
+{
+"id": "phy-gi-007",
+"s": "Physiology",
+"t": "Gastrointestinal",
+"q": "The liver synthesises all of the following EXCEPT:",
+"o": [
+"Albumin",
+"Clotting factor VII",
+"Immunoglobulin G",
+"Fibrinogen"
+],
+"a": 2,
+"e": "Hepatocytes produce albumin, most clotting factors (including fibrinogen and the vitamin K-dependent factors) and many acute phase proteins. Immunoglobulins are made by plasma cells. Factor VIII is made largely by endothelium, which is why it is often normal or high in liver failure.",
+"p": "A rising INR is a sensitive marker of acute liver synthetic failure because factor VII has a short half-life.",
+"m": "'Liver makes nearly every clotting factor except VIII (and makes no antibodies).'"
+},
+{
+"id": "phy-gi-008",
+"s": "Physiology",
+"t": "Gastrointestinal",
+"q": "Ammonia accumulates in hepatic encephalopathy mainly because the liver fails to:",
+"o": [
+"Produce glutamine in muscle",
+"Convert ammonia to urea",
+"Excrete ammonia in bile",
+"Produce bilirubin"
+],
+"a": 1,
+"e": "Gut bacteria produce ammonia, which the liver normally clears via the urea cycle. In liver failure or portosystemic shunting, ammonia reaches the brain, where astrocytes convert it to glutamine, causing swelling and neurotransmitter disturbance. Lactulose traps ammonia as ammonium in the gut.",
+"p": "GI bleeding, infection, constipation and sedatives commonly precipitate encephalopathy.",
+"m": "'Urea cycle = the liver's ammonia recycling bin.' Lactulose 'acidifies the gut to trap ammonia'."
+},
+{
+"id": "phy-gi-009",
+"s": "Physiology",
+"t": "Gastrointestinal",
+"q": "Iron is absorbed mainly in the:",
+"o": [
+"Stomach",
+"Duodenum",
+"Terminal ileum",
+"Colon"
+],
+"a": 1,
+"e": "Dietary iron is absorbed in the duodenum and upper jejunum. Non-haem iron is reduced to Fe2+ and taken up via DMT1. Hepcidin controls absorption by degrading ferroportin. Coeliac disease, which damages the proximal bowel, often presents with iron deficiency.",
+"p": "",
+"m": "'Iron in the Duodenum (Fe-D), Folate in the Jejunum, B12 in the Ileum' — 'Iron First, Folate Follows, B12 at the end.'"
+},
+{
+"id": "phy-hm-007",
+"s": "Physiology",
+"t": "Haematology",
+"q": "Fibrinolysis is mediated mainly by:",
+"o": [
+"Thrombin",
+"Plasmin generated from plasminogen by tissue plasminogen activator",
+"Antithrombin",
+"Factor XIII"
+],
+"a": 1,
+"e": "tPA, released from endothelium, converts fibrin-bound plasminogen into plasmin, which degrades fibrin into fibrin degradation products, including D-dimer. Factor XIII cross-links fibrin to stabilise the clot.",
+"p": "",
+"m": "'tPA = the Plasmin Activator that dissolves clots; D-dimer is the crumbs.'"
+},
+{
+"id": "phy-hm-008",
+"s": "Physiology",
+"t": "Haematology",
+"q": "Blood group O individuals have which antibodies in their plasma?",
+"o": [
+"Anti-A only",
+"Anti-B only",
+"Both anti-A and anti-B",
+"Neither"
+],
+"a": 2,
+"e": "Group O red cells have no A or B antigens, and plasma contains both anti-A and anti-B (mainly IgM). That is why O-negative red cells are the universal red cell donor, and AB plasma is the universal plasma donor.",
+"p": "",
+"m": "'O has nOne on cells, both antibodies in plasma'; 'AB plasma for All Bodies'."
+},
+{
+"id": "phy-en-009",
+"s": "Physiology",
+"t": "Endocrine",
+"q": "Which hormone is released from the posterior pituitary?",
+"o": [
+"ACTH",
+"Growth hormone",
+"Oxytocin",
+"Prolactin"
+],
+"a": 2,
+"e": "The posterior pituitary releases ADH and oxytocin, which are made in the hypothalamus and transported down axons. The anterior pituitary secretes ACTH, TSH, FSH, LH, GH and prolactin.",
+"p": "",
+"m": "Anterior 'FLAT PiG': FSH, LH, ACTH, TSH, Prolactin, GH. Posterior: 'ADH and Oxytocin — the hypothalamus's two couriers.'"
+},
+{
+"id": "phy-en-010",
+"s": "Physiology",
+"t": "Endocrine",
+"q": "Which is the main stimulus for aldosterone secretion apart from angiotensin II?",
+"o": [
+"Hyponatraemia only",
+"Hyperkalaemia",
+"ACTH alone",
+"Hypocalcaemia"
+],
+"a": 1,
+"e": "The adrenal zona glomerulosa responds mainly to angiotensin II and a raised serum potassium. ACTH has only a minor, transient effect. This is why aldosterone is preserved in secondary adrenal insufficiency.",
+"p": "",
+"m": "'Aldosterone's two bosses: Angiotensin II and K+.'"
+},
+{
+"id": "phy-en-011",
+"s": "Physiology",
+"t": "Endocrine",
+"q": "In DKA, the main ketone bodies produced are:",
+"o": [
+"Lactate and pyruvate",
+"Beta-hydroxybutyrate and acetoacetate",
+"Acetone only",
+"Glycerol and free fatty acids"
+],
+"a": 1,
+"e": "Insulin deficiency and glucagon excess drive lipolysis. The liver oxidises fatty acids to acetyl-CoA and converts it to acetoacetate and beta-hydroxybutyrate. Urine dipsticks detect only acetoacetate; blood ketone meters measure beta-hydroxybutyrate.",
+"p": "",
+"m": "'Ketones: B and A' — Beta-hydroxybutyrate (Blood test) and Acetoacetate (urine dipstick)."
+},
+{
+"id": "phy-cv-017",
+"s": "Physiology",
+"t": "Cardiovascular",
+"q": "Systemic vascular resistance is calculated as:",
+"o": [
+"(MAP − CVP) ÷ cardiac output",
+"Cardiac output × heart rate",
+"MAP × cardiac output",
+"Stroke volume ÷ end-diastolic volume"
+],
+"a": 0,
+"e": "By analogy with Ohm's law (V = IR), the pressure drop across the systemic circulation equals flow times resistance. So SVR = (MAP − CVP) / CO, multiplied by 80 to convert to dyn·s·cm⁻⁵.",
+"p": "",
+"m": "'Ohm's law for blood: ΔP = Q × R' — pressure is flow times resistance."
+},
+{
+"id": "phy-cv-018",
+"s": "Physiology",
+"t": "Cardiovascular",
+"q": "Ejection fraction is calculated as:",
+"o": [
+"SV ÷ EDV",
+"ESV ÷ EDV",
+"CO ÷ HR",
+"EDV − ESV"
+],
+"a": 0,
+"e": "EF = stroke volume ÷ end-diastolic volume, where SV = EDV − ESV. Normal is about 55–70%. EF depends on preload, afterload and contractility, so it is not a pure measure of contractility.",
+"p": "",
+"m": "'EF = what you Fired (SV) out of what you Filled (EDV).'"
+},
+{
+"id": "phy-cv-019",
+"s": "Physiology",
+"t": "Cardiovascular",
+"q": "A third heart sound (S3) in an older adult most commonly indicates:",
+"o": [
+"A stiff, non-compliant ventricle",
+"Rapid filling of a dilated, failing ventricle",
+"Mitral stenosis",
+"Aortic stenosis"
+],
+"a": 1,
+"e": "S3 occurs in early diastole during rapid ventricular filling. It is normal in children, young adults and pregnancy, but in older adults it suggests volume overload and systolic heart failure. S4 occurs in late diastole as the atrium contracts into a stiff ventricle.",
+"p": "",
+"m": "'S3 = SLOSH-ing-in (Ken-tuc-ky)', 'S4 = a STIFF wall (Ten-nes-see).'"
+},
+{
+"id": "phy-cv-020",
+"s": "Physiology",
+"t": "Cardiovascular",
+"q": "The Valsalva manoeuvre terminates SVT mainly by:",
+"o": [
+"Raising sympathetic tone",
+"Increasing vagal tone via the baroreflex during the release phase",
+"Lowering intrathoracic pressure",
+"Directly blocking calcium channels"
+],
+"a": 1,
+"e": "Straining raises intrathoracic pressure and reduces venous return and BP. On release, blood surges back and BP overshoots, which triggers a strong baroreflex vagal discharge that slows AV nodal conduction. Lying the patient flat with legs raised on release (the modified Valsalva) improves success.",
+"p": "",
+"m": "'Strain, then release, then the vagal brake slams on.' Legs up on release = REVERT trial."
+},
+{
+"id": "phy-rs-014",
+"s": "Physiology",
+"t": "Respiratory",
+"q": "Which spirometry pattern is typical of obstructive lung disease?",
+"o": [
+"Reduced FEV1 and FVC with a normal or raised FEV1/FVC ratio",
+"Reduced FEV1/FVC ratio below about 0.7",
+"Normal FEV1 with reduced FVC",
+"Increased FVC"
+],
+"a": 1,
+"e": "In obstruction (asthma, COPD), FEV1 falls more than FVC, so the ratio drops below about 0.7 (or below the lower limit of normal). In restriction (fibrosis, chest wall disease), both fall together and the ratio is normal or high.",
+"p": "",
+"m": "'Obstructive = Out is slow (low ratio); Restrictive = Reduced size (normal ratio).'"
+},
+{
+"id": "phy-rs-015",
+"s": "Physiology",
+"t": "Respiratory",
+"q": "Compliance of the respiratory system is defined as:",
+"o": [
+"Change in pressure ÷ change in volume",
+"Change in volume ÷ change in pressure",
+"Airway resistance × flow",
+"Tidal volume × respiratory rate"
+],
+"a": 1,
+"e": "Compliance = ΔV/ΔP. Low compliance (stiff lungs, as in ARDS, fibrosis or pulmonary oedema) needs higher pressures for the same tidal volume. Emphysema increases lung compliance through loss of elastic tissue.",
+"p": "",
+"m": "'Compliance = how much Volume you get per unit of Push.' Stiff lungs = low compliance."
+},
+{
+"id": "phy-rs-016",
+"s": "Physiology",
+"t": "Respiratory",
+"q": "Diffusion of a gas across the alveolar membrane is increased by:",
+"o": [
+"Thicker membrane",
+"Larger surface area and greater partial pressure gradient",
+"Lower solubility",
+"Smaller surface area"
+],
+"a": 1,
+"e": "Fick's law: diffusion is proportional to area × partial pressure difference × solubility, and inversely proportional to membrane thickness. CO2 diffuses about 20 times faster than O2 because it is far more soluble. Fibrosis thickens the membrane, and emphysema reduces area.",
+"p": "",
+"m": "Fick's law: 'Area Pushes, Thickness Blocks.'"
+},
+{
+"id": "phy-rn-010",
+"s": "Physiology",
+"t": "Renal",
+"q": "Loop diuretic action on the thick ascending limb also increases urinary loss of:",
+"o": [
+"Calcium and magnesium",
+"Glucose",
+"Phosphate only",
+"Bicarbonate only"
+],
+"a": 0,
+"e": "NKCC2 activity creates a lumen-positive voltage that drives paracellular reabsorption of calcium and magnesium. Blocking it with furosemide abolishes that voltage, so more calcium and magnesium are lost. Thiazides do the opposite with calcium, reducing its excretion.",
+"p": "",
+"m": "'Loops Lose calcium; Thiazides Take it back.'"
+},
+{
+"id": "phy-rn-011",
+"s": "Physiology",
+"t": "Renal",
+"q": "The macula densa senses changes in:",
+"o": [
+"Glomerular hydrostatic pressure directly",
+"NaCl concentration in the distal tubular fluid",
+"Plasma potassium",
+"Urine osmolality"
+],
+"a": 1,
+"e": "Macula densa cells sit where the thick ascending limb meets its own glomerulus. They detect NaCl delivery and adjust afferent arteriolar tone (tubuloglomerular feedback) and renin release from juxtaglomerular cells.",
+"p": "",
+"m": "'Macula densa = the salt sensor that tells the glomerulus to speed up or slow down.'"
+},
+{
+"id": "phy-ne-008",
+"s": "Physiology",
+"t": "Neurophysiology",
+"q": "The blood–brain barrier is formed mainly by:",
+"o": [
+"Fenestrated capillaries",
+"Tight junctions between cerebral capillary endothelial cells, supported by astrocytes",
+"The arachnoid mater",
+"Choroid plexus epithelium only"
+],
+"a": 1,
+"e": "Cerebral capillary endothelium has tight junctions and few vesicles, limiting passive movement of polar molecules. Astrocyte foot processes and pericytes support it. Lipid-soluble drugs cross readily, while ionised drugs do not. Some areas (the circumventricular organs) lack the barrier.",
+"p": "",
+"m": "'BBB = Brick wall with Bouncers' (tight junctions with astrocyte foot guards)."
+},
+{
+"id": "phy-ne-009",
+"s": "Physiology",
+"t": "Neurophysiology",
+"q": "The Monro–Kellie doctrine states that within the fixed skull:",
+"o": [
+"ICP rises linearly with any volume added",
+"An increase in one component (brain, blood, CSF) must be offset by a decrease in another",
+"CSF production stops when ICP rises",
+"Arterial blood volume is constant"
+],
+"a": 1,
+"e": "The skull is a rigid box containing brain, blood and CSF. Early on, CSF and venous blood are displaced to compensate. Once this reserve is used up, small added volumes cause steep rises in ICP (the right-hand side of the pressure–volume curve).",
+"p": "",
+"m": "'Three tenants in a fixed flat: brain, blood, CSF. One gets bigger, another must move out.'"
+},
+{
+"id": "phy-ne-010",
+"s": "Physiology",
+"t": "Neurophysiology",
+"q": "Cushing's reflex (raised ICP) classically produces:",
+"o": [
+"Hypotension and tachycardia",
+"Hypertension, bradycardia and irregular breathing",
+"Hypotension and bradycardia",
+"Hypertension and tachycardia only"
+],
+"a": 1,
+"e": "Brainstem ischaemia triggers a sympathetic surge to raise MAP and maintain cerebral perfusion. Baroreceptors respond to the hypertension with reflex bradycardia. Irregular respiration reflects brainstem compression. It is a late, pre-terminal sign.",
+"p": "",
+"m": "Cushing's triad: 'High BP, Low HR, Weird breathing' — the brain screaming for blood."
+},
+{
+"id": "phy-sp-001",
+"s": "Physiology",
+"t": "Pregnancy & age",
+"q": "Which change occurs in normal pregnancy?",
+"o": [
+"Decreased cardiac output",
+"Increased plasma volume greater than red cell mass, causing dilutional anaemia",
+"Increased systemic vascular resistance",
+"Raised PaCO2"
+],
+"a": 1,
+"e": "Plasma volume rises by about 40–50% while red cell mass rises by about 20–30%, causing physiological anaemia. Cardiac output rises 30–50%, SVR falls, and progesterone drives hyperventilation, lowering PaCO2 to about 30 mmHg.",
+"p": "A 'normal' PaCO2 of 40 in a pregnant asthmatic suggests respiratory fatigue.",
+"m": "Pregnancy: 'Everything goes Up except resistance and CO2.'"
+},
+{
+"id": "phy-sp-002",
+"s": "Physiology",
+"t": "Pregnancy & age",
+"q": "After 20 weeks, a pregnant trauma patient should be tilted or have the uterus displaced to the left mainly to:",
+"o": [
+"Improve ventilation",
+"Relieve aortocaval compression and restore venous return",
+"Prevent aspiration",
+"Reduce fetal heart rate"
+],
+"a": 1,
+"e": "In the supine position, the gravid uterus compresses the IVC (and aorta), which can drop cardiac output by up to 30%. Manual left uterine displacement or a left lateral tilt restores venous return.",
+"p": "In maternal cardiac arrest beyond 20 weeks, perimortem caesarean is considered by 4–5 minutes.",
+"m": "'Lift and shift to the Left' — uterus off the IVC."
+},
+{
+"id": "phy-sp-003",
+"s": "Physiology",
+"t": "Pregnancy & age",
+"q": "Compared with adults, infants are more prone to hypoxaemia during apnoea mainly because they have:",
+"o": [
+"Lower oxygen consumption per kg",
+"Higher oxygen consumption per kg and lower FRC relative to demand",
+"More alveoli",
+"Lower respiratory rate"
+],
+"a": 1,
+"e": "Infants consume about twice as much oxygen per kg as adults and have a small FRC relative to that demand. Their oxygen reserve is used up quickly, so they desaturate much faster during apnoea.",
+"p": "",
+"m": "'Small tank, big engine' — babies run out of oxygen fast."
+},
+{
+"id": "phy-sp-004",
+"s": "Physiology",
+"t": "Pregnancy & age",
+"q": "In a neonate, the ductus arteriosus normally closes functionally within days of birth mainly due to:",
+"o": [
+"Falling oxygen tension",
+"Rising oxygen tension and falling prostaglandin levels",
+"Rising pulmonary vascular resistance",
+"Increased circulating prostaglandin E2"
+],
+"a": 1,
+"e": "After birth, rising PaO2 and the loss of placental prostaglandins cause the duct to constrict. In duct-dependent congenital heart disease, alprostadil (PGE1) is given to keep it open.",
+"p": "A neonate collapsing in the first weeks may have a duct-dependent cardiac lesion.",
+"m": "'Oxygen closes the duct, prostaglandin keeps it open.'"
+},
+{
+"id": "phy-ab-008",
+"s": "Physiology",
+"t": "Acid–base",
+"q": "Albumin affects the anion gap because:",
+"o": [
+"It is a cation",
+"It is a major unmeasured anion, so hypoalbuminaemia lowers the gap",
+"It binds sodium",
+"It is excreted in acidosis"
+],
+"a": 1,
+"e": "Albumin carries a negative charge and accounts for much of the normal anion gap. For each 10 g/L fall in albumin, the gap falls by about 2.5 mmol/L. Without correction, a high anion gap acidosis can be missed in critically ill patients.",
+"p": "",
+"m": "'Albumin is the hidden anion: low albumin hides a gap.' Add 2.5 per 10 g/L below 40."
+},
+{
+"id": "phy-th-004",
+"s": "Physiology",
+"t": "Thermoregulation",
+"q": "Brown adipose tissue generates heat in neonates through:",
+"o": [
+"Shivering",
+"Uncoupling protein 1 (thermogenin) in mitochondria",
+"Increased glycolysis only",
+"Peripheral vasodilation"
+],
+"a": 1,
+"e": "Brown fat mitochondria contain UCP1, which lets protons leak back across the inner membrane without making ATP, releasing energy as heat. Neonates rely on this non-shivering thermogenesis, driven by noradrenaline.",
+"p": "",
+"m": "'Brown fat burns, white fat stores.' UCP1 'short-circuits' mitochondria."
+},
+{
+"id": "phy-hm-009",
+"s": "Physiology",
+"t": "Haematology",
+"q": "The main effect of hypothermia on coagulation is:",
+"o": [
+"Hypercoagulability",
+"Impaired enzyme function of clotting factors and platelets, causing coagulopathy",
+"No effect",
+"Increased fibrinogen"
+],
+"a": 1,
+"e": "Coagulation enzymes work best at 37 °C. Hypothermia slows them and impairs platelet function. Standard labs warm samples to 37 °C, so tests may look normal despite clinical bleeding. Hypothermia, acidosis and coagulopathy form the trauma 'lethal triad'.",
+"p": "",
+"m": "Trauma 'lethal triad': 'Cold, Acidic, can't Clot.'"
+},
+{
+"id": "phy-mu-005",
+"s": "Physiology",
+"t": "Muscle",
+"q": "Smooth muscle contraction is regulated mainly by phosphorylation of:",
+"o": [
+"Troponin I",
+"Myosin light chains",
+"Tropomyosin",
+"Actin"
+],
+"a": 1,
+"e": "In smooth muscle, Ca2+–calmodulin activates myosin light chain kinase, which phosphorylates myosin light chains and enables cross-bridge cycling. Myosin light chain phosphatase relaxes it. Nitric oxide (via cGMP) promotes relaxation by favouring dephosphorylation.",
+"p": "",
+"m": "'Smooth muscle switches on myosin itself (MLCK); skeletal unlocks actin (troponin).'"
 }
 ]
 }
