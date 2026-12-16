@@ -1,6 +1,6 @@
 {
-"version": 5,
-"updated": "2026-12-13",
+"version": 6,
+"updated": "2026-12-16",
 "questions": [
 {
 "id": "phy-cv-001",
@@ -5073,6 +5073,1366 @@
 "e": "In smooth muscle, Ca2+–calmodulin activates myosin light chain kinase, which phosphorylates myosin light chains and enables cross-bridge cycling. Myosin light chain phosphatase relaxes it. Nitric oxide (via cGMP) promotes relaxation by favouring dephosphorylation.",
 "p": "",
 "m": "'Smooth muscle switches on myosin itself (MLCK); skeletal unlocks actin (troponin).'"
+},
+{
+"id": "ana-pv-004",
+"s": "Anatomy",
+"t": "Pelvis and perineum",
+"q": "Which structure passes through the obturator canal?",
+"o": [
+"Pudendal nerve",
+"Obturator nerve and vessels",
+"Femoral nerve",
+"Sciatic nerve"
+],
+"a": 1,
+"e": "The obturator nerve (L2–L4) and vessels leave the pelvis through the obturator canal to reach the medial thigh. The nerve supplies the hip adductors and a patch of skin on the medial thigh. An obturator hernia can compress it, causing medial thigh pain (Howship–Romberg sign).",
+"p": "",
+"m": "'Obturator = Off to the adductors' through the obturator canal."
+},
+{
+"id": "ana-pv-005",
+"s": "Anatomy",
+"t": "Pelvis and perineum",
+"q": "The ureter crosses which vessel near the pelvic brim, where it can be injured in pelvic surgery?",
+"o": [
+"Common iliac artery bifurcation",
+"Inferior mesenteric artery",
+"Femoral artery",
+"Internal pudendal artery"
+],
+"a": 0,
+"e": "The ureter enters the pelvis by crossing the bifurcation of the common iliac artery. In the pelvis, it passes under the uterine artery near the cervix ('water under the bridge'), a classic site of injury during hysterectomy.",
+"p": "",
+"m": "'Water under the bridge': the ureter (water) passes under the uterine artery (bridge)."
+},
+{
+"id": "ana-pv-006",
+"s": "Anatomy",
+"t": "Pelvis and perineum",
+"q": "Ovarian torsion compromises blood flow mainly from the:",
+"o": [
+"Uterine artery only",
+"Ovarian artery in the suspensory (infundibulopelvic) ligament",
+"Internal pudendal artery",
+"Inferior epigastric artery"
+],
+"a": 1,
+"e": "The ovarian artery comes directly from the abdominal aorta and reaches the ovary in the suspensory ligament. Twisting of the ovary around this pedicle (and the utero-ovarian ligament) first obstructs venous and lymphatic drainage, then arterial inflow. Doppler flow can be preserved, so a normal Doppler does not exclude torsion.",
+"p": "",
+"m": "'Ovarian arteries come straight from the Aorta, like testicular arteries.'"
+},
+{
+"id": "ana-pv-007",
+"s": "Anatomy",
+"t": "Pelvis and perineum",
+"q": "Testicular venous drainage on the left goes into the:",
+"o": [
+"IVC",
+"Left renal vein",
+"Left common iliac vein",
+"Left internal iliac vein"
+],
+"a": 1,
+"e": "The right testicular vein drains directly into the IVC, but the left drains into the left renal vein at a right angle. This contributes to left-sided varicoceles. A new left varicocele in an older man can signal a renal tumour obstructing the renal vein.",
+"p": "",
+"m": "'Left goes via the Left renal (L-L); Right goes straight to the IVC.'"
+},
+{
+"id": "ana-pv-008",
+"s": "Anatomy",
+"t": "Pelvis and perineum",
+"q": "Lymph from the testes drains first to the:",
+"o": [
+"Inguinal nodes",
+"Para-aortic nodes",
+"Internal iliac nodes",
+"Axillary nodes"
+],
+"a": 1,
+"e": "The testes develop in the abdomen and descend, bringing their lymphatics with them, so they drain to para-aortic nodes near L1–L2. The scrotal skin drains to the superficial inguinal nodes.",
+"p": "",
+"m": "'Testes go home to where they were born' — para-aortic nodes."
+},
+{
+"id": "ana-bk-004",
+"s": "Anatomy",
+"t": "Spine and back",
+"q": "How many cervical spinal nerves are there?",
+"o": [
+"7",
+"8",
+"12",
+"5"
+],
+"a": 1,
+"e": "There are 7 cervical vertebrae but 8 cervical nerves. C1–C7 nerves exit above their numbered vertebra, C8 exits below C7, and from T1 downward each nerve exits below its vertebra.",
+"p": "",
+"m": "'7 bones, 8 nerves' — C8 is the extra one that 'squeezes in' below C7."
+},
+{
+"id": "ana-bk-005",
+"s": "Anatomy",
+"t": "Spine and back",
+"q": "A Jefferson fracture is a burst fracture of:",
+"o": [
+"C1 (atlas)",
+"C2 dens",
+"C2 pars interarticularis",
+"C7 spinous process"
+],
+"a": 0,
+"e": "Axial loading (for example diving into shallow water) splits the C1 ring at the anterior and posterior arches. A hangman's fracture is a bilateral pars fracture of C2. A clay-shoveller's fracture is a C7 spinous process avulsion.",
+"p": "",
+"m": "'Jefferson Jumps on his head' (axial load → C1). 'Hangman Hangs at C2.'"
+},
+{
+"id": "ana-bk-006",
+"s": "Anatomy",
+"t": "Spine and back",
+"q": "The three-column model of spinal stability (Denis) predicts instability when how many columns are disrupted?",
+"o": [
+"One",
+"Two or more",
+"Only the anterior column",
+"Only the posterior column"
+],
+"a": 1,
+"e": "Denis divided the thoracolumbar spine into anterior, middle and posterior columns. Disruption of two or more columns, or of the middle column with others, suggests instability. Burst fractures involve the middle column and can retropulse bone into the canal.",
+"p": "",
+"m": "'One column wobbles, two columns topple.'"
+},
+{
+"id": "ana-ab-010",
+"s": "Anatomy",
+"t": "Abdomen",
+"q": "The appendix base is located at the convergence of the:",
+"o": [
+"Taeniae coli on the caecum",
+"Ileocaecal valve",
+"Hepatic flexure",
+"Sigmoid mesocolon"
+],
+"a": 0,
+"e": "The three taeniae coli converge on the appendix base, a reliable way to find it at surgery. The tip position varies (retrocaecal is most common), which changes how appendicitis presents, for example with psoas irritation.",
+"p": "",
+"m": "'Follow the three ribbons (taeniae) to the appendix.'"
+},
+{
+"id": "ana-ab-011",
+"s": "Anatomy",
+"t": "Abdomen",
+"q": "Which organ is most commonly injured in blunt abdominal trauma?",
+"o": [
+"Pancreas",
+"Spleen",
+"Kidney",
+"Bladder"
+],
+"a": 1,
+"e": "The spleen and liver are the most commonly injured solid organs in blunt trauma. Splenic injury may cause left shoulder tip pain (Kehr's sign) from diaphragmatic irritation. Many stable splenic injuries are managed non-operatively or with angioembolisation.",
+"p": "",
+"m": "'Spleen and liver take the hit' in blunt trauma. Kehr's: 'Kehr = kerb pain at the shoulder'."
+},
+{
+"id": "ana-ab-012",
+"s": "Anatomy",
+"t": "Abdomen",
+"q": "The coeliac trunk gives rise to which three branches?",
+"o": [
+"Left gastric, splenic and common hepatic arteries",
+"SMA, IMA and renal arteries",
+"Gastroduodenal, right gastric and cystic arteries",
+"Middle colic, right colic and ileocolic arteries"
+],
+"a": 0,
+"e": "The coeliac trunk (foregut artery, at about T12) gives off the left gastric, splenic and common hepatic arteries. The SMA supplies the midgut and the IMA the hindgut.",
+"p": "",
+"m": "'Left Hand Side' — Left gastric, Hepatic (common), Splenic."
+},
+{
+"id": "ana-ab-013",
+"s": "Anatomy",
+"t": "Abdomen",
+"q": "Which part of the gut is supplied by the superior mesenteric artery?",
+"o": [
+"Oesophagus to proximal duodenum",
+"Distal duodenum to proximal two-thirds of the transverse colon",
+"Distal transverse colon to upper rectum",
+"Lower rectum and anal canal"
+],
+"a": 1,
+"e": "The SMA supplies the midgut, from the second part of the duodenum (below the ampulla) to two-thirds of the way along the transverse colon. Acute SMA occlusion causes mesenteric ischaemia with pain out of proportion to the examination findings.",
+"p": "",
+"m": "'Foregut–coeliac, Midgut–SMA, Hindgut–IMA' — 'From the ampulla to two-thirds of the transverse'."
+},
+{
+"id": "ana-th-010",
+"s": "Anatomy",
+"t": "Thorax",
+"q": "The angle of Louis (sternal angle) marks the level of:",
+"o": [
+"T2",
+"T4/T5 intervertebral disc and the second costal cartilage",
+"T8",
+"T10"
+],
+"a": 1,
+"e": "The sternal angle is where the manubrium meets the sternal body. It sits at the second rib and the T4/T5 disc. This level also marks the tracheal bifurcation, the start and end of the aortic arch, and the azygos vein joining the SVC.",
+"p": "",
+"m": "'Angle of Louis = Level of Lots': rib 2, T4/5, carina, arch of aorta."
+},
+{
+"id": "ana-th-011",
+"s": "Anatomy",
+"t": "Thorax",
+"q": "The IVC passes through the diaphragm at which vertebral level?",
+"o": [
+"T8",
+"T10",
+"T12",
+"L1"
+],
+"a": 0,
+"e": "IVC passes at T8 (caval opening), the oesophagus at T10, and the aorta at T12 (aortic hiatus, behind the diaphragm).",
+"p": "",
+"m": "'I 8 10 eggs at 12': IVC T8, oesophagus T10, aorta T12. Or 'Vena cava (8 letters) T8; Oesophagus (10) T10; Aortic hiatus (12) T12'."
+},
+{
+"id": "ana-th-012",
+"s": "Anatomy",
+"t": "Thorax",
+"q": "Which structure lies most anterior in the mediastinum behind the sternum and is at risk with a tension pneumothorax needle in the wrong spot?",
+"o": [
+"Oesophagus",
+"Internal thoracic (mammary) artery",
+"Descending aorta",
+"Thoracic duct"
+],
+"a": 1,
+"e": "The internal thoracic arteries run vertically about 1–2 cm lateral to the sternal edge. Needle decompression placed too medially in the 2nd intercostal space can injure them. Placing it at the midclavicular line, or in the 4th–5th space in the mid-axillary line, avoids this.",
+"p": "",
+"m": "'Stay out of the mammary lane' — keep 2+ cm from the sternal edge."
+},
+{
+"id": "ana-th-013",
+"s": "Anatomy",
+"t": "Thorax",
+"q": "The right lung has how many lobes and fissures?",
+"o": [
+"2 lobes, 1 fissure",
+"3 lobes, 2 fissures (oblique and horizontal)",
+"3 lobes, 1 fissure",
+"2 lobes, 2 fissures"
+],
+"a": 1,
+"e": "The right lung has upper, middle and lower lobes separated by the horizontal and oblique fissures. The left lung has two lobes separated by the oblique fissure, plus the lingula, which corresponds to the right middle lobe.",
+"p": "",
+"m": "'Right is Rich (3 lobes), Left Leaves room for the heart (2 lobes + lingula).'"
+},
+{
+"id": "ana-th-014",
+"s": "Anatomy",
+"t": "Thorax",
+"q": "Aspiration in a supine patient most often affects the:",
+"o": [
+"Right middle lobe",
+"Posterior segment of the right upper lobe and superior segment of the right lower lobe",
+"Left lingula",
+"Apices bilaterally"
+],
+"a": 1,
+"e": "In the supine position, gravity carries aspirated material to dependent posterior segments, especially the posterior right upper lobe and superior right lower lobe. Upright patients aspirate into the basal segments of the right lower lobe.",
+"p": "",
+"m": "'Lying down = Lands at the back; Upright = drops to the bottom.' Right side wins because the bronchus is straighter."
+},
+{
+"id": "ana-hn-011",
+"s": "Anatomy",
+"t": "Head and neck",
+"q": "The external jugular vein crosses superficial to which muscle?",
+"o": [
+"Trapezius",
+"Sternocleidomastoid",
+"Platysma",
+"Scalenus anterior"
+],
+"a": 1,
+"e": "The EJV runs obliquely over sternocleidomastoid, deep to platysma, and drains into the subclavian vein. It is visible and useful for peripheral access. The internal jugular runs deep to SCM within the carotid sheath.",
+"p": "",
+"m": "'External = on top of SCM; Internal = under it.'"
+},
+{
+"id": "ana-hn-012",
+"s": "Anatomy",
+"t": "Head and neck",
+"q": "Which nerve is at risk during incision and drainage of a parotid abscess?",
+"o": [
+"Hypoglossal",
+"Facial nerve",
+"Glossopharyngeal",
+"Lingual"
+],
+"a": 1,
+"e": "The facial nerve passes through the parotid gland and divides into its five branches within it. Incisions over the parotid should run parallel to these branches.",
+"p": "",
+"m": "Facial nerve branches 'To Zanzibar By Motor Car': Temporal, Zygomatic, Buccal, Marginal mandibular, Cervical."
+},
+{
+"id": "ana-hn-013",
+"s": "Anatomy",
+"t": "Head and neck",
+"q": "Orbital floor (blowout) fracture can trap which muscle, limiting upward gaze?",
+"o": [
+"Superior rectus",
+"Inferior rectus",
+"Lateral rectus",
+"Superior oblique"
+],
+"a": 1,
+"e": "The orbital floor is thin above the maxillary sinus. A blow to the orbit raises pressure and fractures the floor; the inferior rectus or surrounding fat can herniate and become trapped, restricting upgaze. Infraorbital nerve injury causes cheek numbness.",
+"p": "Entrapment with nausea and bradycardia (oculocardiac reflex) needs urgent surgery.",
+"m": "'Floor breaks, Inferior rectus falls in' → can't look up, numb cheek."
+},
+{
+"id": "ana-hn-014",
+"s": "Anatomy",
+"t": "Head and neck",
+"q": "Which extraocular muscle is supplied by the trochlear nerve (CN IV)?",
+"o": [
+"Superior rectus",
+"Superior oblique",
+"Lateral rectus",
+"Inferior oblique"
+],
+"a": 1,
+"e": "CN IV supplies superior oblique, which depresses the eye when adducted (looking down and in, as when walking downstairs). CN VI supplies lateral rectus. CN III supplies the rest.",
+"p": "",
+"m": "'LR6 SO4, all the rest are 3.'"
+},
+{
+"id": "ana-hn-015",
+"s": "Anatomy",
+"t": "Head and neck",
+"q": "A Le Fort II fracture is best described as a:",
+"o": [
+"Horizontal fracture above the teeth",
+"Pyramidal fracture through the nasal bridge, orbital floor and maxilla",
+"Complete craniofacial dissociation",
+"Isolated zygomatic arch fracture"
+],
+"a": 1,
+"e": "Le Fort I is a horizontal maxillary fracture above the teeth ('floating palate'). Le Fort II is pyramidal, through the nasal bones, medial orbit and maxilla. Le Fort III separates the face from the skull base. All may threaten the airway.",
+"p": "",
+"m": "'I = floating palate, II = pyramid (nose), III = whole face' — the numbers climb up the face."
+},
+{
+"id": "ana-ne-011",
+"s": "Anatomy",
+"t": "Neuroanatomy",
+"q": "Lateral medullary (Wallenberg) syndrome usually results from occlusion of the:",
+"o": [
+"Anterior spinal artery",
+"Posterior inferior cerebellar or vertebral artery",
+"Middle cerebral artery",
+"Basilar tip"
+],
+"a": 1,
+"e": "Infarction of the lateral medulla causes ipsilateral facial pain and temperature loss, contralateral body pain and temperature loss, ipsilateral Horner syndrome, ataxia, vertigo, dysphagia and hoarseness. Weakness is usually absent.",
+"p": "",
+"m": "'PICA chicken: you can't Pick-up (swallow), Pain crosses sides, Horner on the same side.'"
+},
+{
+"id": "ana-ne-012",
+"s": "Anatomy",
+"t": "Neuroanatomy",
+"q": "The circle of Willis connects the internal carotid and vertebrobasilar systems through the:",
+"o": [
+"Middle cerebral arteries",
+"Posterior communicating arteries",
+"Anterior inferior cerebellar arteries",
+"Ophthalmic arteries"
+],
+"a": 1,
+"e": "The posterior communicating arteries join each ICA to the posterior cerebral arteries, and the anterior communicating artery links the two ACAs. Berry aneurysms most commonly occur at the anterior communicating artery and the PComm–ICA junction.",
+"p": "A PComm aneurysm can compress CN III, causing a painful third nerve palsy with a dilated pupil.",
+"m": "'PComm = Phone line between front (carotid) and back (vertebrobasilar).'"
+},
+{
+"id": "ana-ne-013",
+"s": "Anatomy",
+"t": "Neuroanatomy",
+"q": "Damage to Broca's area typically causes:",
+"o": [
+"Fluent speech with poor comprehension",
+"Non-fluent, effortful speech with relatively preserved comprehension",
+"Loss of vision",
+"Contralateral leg weakness"
+],
+"a": 1,
+"e": "Broca's area is in the inferior frontal gyrus of the dominant hemisphere. Lesions cause expressive aphasia: slow, broken speech with good comprehension and awareness of the deficit. Wernicke's area, in the superior temporal gyrus, gives fluent but meaningless speech with poor comprehension.",
+"p": "",
+"m": "'Broca = Broken speech; Wernicke = Wordy nonsense.'"
+},
+{
+"id": "ana-ul-014",
+"s": "Anatomy",
+"t": "Upper limb",
+"q": "In the cubital fossa, what is the order of structures from lateral to medial?",
+"o": [
+"Median nerve, brachial artery, biceps tendon",
+"Biceps tendon, brachial artery, median nerve",
+"Brachial artery, median nerve, biceps tendon",
+"Ulnar nerve, median nerve, brachial artery"
+],
+"a": 1,
+"e": "From lateral to medial: biceps tendon, brachial artery, median nerve. The median cubital vein lies superficially and is used for venepuncture. The radial nerve lies deep to brachioradialis at the lateral edge.",
+"p": "",
+"m": "'TAN' lateral to medial: Tendon, Artery, Nerve. Or 'Really Need Beer To Be At My Nicest': Radial nerve, Biceps Tendon, Brachial Artery, Median Nerve."
+},
+{
+"id": "ana-ul-015",
+"s": "Anatomy",
+"t": "Upper limb",
+"q": "A boxer's fracture involves the:",
+"o": [
+"Neck of the fifth metacarpal",
+"Base of the first metacarpal",
+"Scaphoid waist",
+"Distal phalanx"
+],
+"a": 0,
+"e": "Punching a hard object with a closed fist often fractures the fifth metacarpal neck. Check for rotational deformity (scissoring of the fingers in flexion), and for a 'fight bite' laceration over the knuckle, which needs washout and antibiotics.",
+"p": "",
+"m": "'Boxer hits with the little knuckle → 5th metacarpal neck.' Bennett's = 'Base of the thumb'."
+},
+{
+"id": "ana-ul-016",
+"s": "Anatomy",
+"t": "Upper limb",
+"q": "A Bennett fracture is an intra-articular fracture of the:",
+"o": [
+"Base of the first metacarpal",
+"Fifth metacarpal neck",
+"Distal radius",
+"Scaphoid"
+],
+"a": 0,
+"e": "Bennett fracture is an intra-articular fracture-dislocation at the base of the thumb metacarpal. Abductor pollicis longus pulls the distal fragment proximally and radially, making it unstable; it usually needs surgical fixation. A Rolando fracture is a comminuted version.",
+"p": "",
+"m": "'Bennett = Base of the thumb, Bad (unstable).'"
+},
+{
+"id": "ana-ul-017",
+"s": "Anatomy",
+"t": "Upper limb",
+"q": "Gamekeeper's (skier's) thumb is an injury to the:",
+"o": [
+"Radial collateral ligament of the thumb MCP joint",
+"Ulnar collateral ligament of the thumb MCP joint",
+"Flexor pollicis longus tendon",
+"Scapholunate ligament"
+],
+"a": 1,
+"e": "Forced abduction of the thumb, for example falling on a ski pole, tears the UCL at the MCP joint. Weak pinch grip results. A Stener lesion, where the adductor aponeurosis traps the torn ligament, needs surgery.",
+"p": "",
+"m": "'Ski pole pulls the thumb out → Ulnar side tears.'"
+},
+{
+"id": "ana-ul-018",
+"s": "Anatomy",
+"t": "Upper limb",
+"q": "Mallet finger results from disruption of the:",
+"o": [
+"Flexor digitorum profundus insertion",
+"Extensor tendon insertion at the distal phalanx",
+"Central slip",
+"Volar plate"
+],
+"a": 1,
+"e": "A blow to the extended fingertip ruptures or avulses the terminal extensor tendon, leaving the DIP joint flexed. It is treated with a splint holding the DIP in extension continuously for 6–8 weeks. Central slip injury causes a boutonnière deformity.",
+"p": "",
+"m": "'Mallet = the hammer droops at the tip' (DIP extensor gone)."
+},
+{
+"id": "ana-ll-011",
+"s": "Anatomy",
+"t": "Lower limb",
+"q": "The femoral nerve supplies which muscle group?",
+"o": [
+"Hamstrings",
+"Quadriceps",
+"Hip adductors",
+"Calf muscles"
+],
+"a": 1,
+"e": "The femoral nerve (L2–L4) supplies quadriceps, sartorius and pectineus, and sensation over the anterior thigh and, through the saphenous branch, the medial leg. Loss weakens knee extension and the patellar reflex.",
+"p": "",
+"m": "'Femoral Fronts the thigh' (quads). Sciatic sits behind (hamstrings)."
+},
+{
+"id": "ana-ll-012",
+"s": "Anatomy",
+"t": "Lower limb",
+"q": "Which knee structure is torn in a classic 'pop' with rapid swelling after a pivoting injury?",
+"o": [
+"Medial collateral ligament",
+"Anterior cruciate ligament",
+"Patellar tendon",
+"Lateral meniscus only"
+],
+"a": 1,
+"e": "ACL rupture classically follows a non-contact pivot, with an audible pop, inability to continue and a haemarthrosis within hours. Lachman's test is the most sensitive clinical test. Meniscal tears swell more slowly.",
+"p": "",
+"m": "'Pivot, Pop, Puffy knee = ACL.'"
+},
+{
+"id": "ana-ll-013",
+"s": "Anatomy",
+"t": "Lower limb",
+"q": "A Maisonneuve fracture involves a medial ankle injury plus a fracture of the:",
+"o": [
+"Distal fibula",
+"Proximal fibula",
+"Talus",
+"Calcaneus"
+],
+"a": 1,
+"e": "An external rotation force tears the medial structures and the syndesmosis, then fractures the proximal fibula. It is easily missed unless the whole fibula is examined. It is unstable and usually needs surgical fixation.",
+"p": "",
+"m": "'MaisonNEUVE = the break is far away at the knee (proximal fibula).' Always palpate the whole fibula."
+},
+{
+"id": "ana-ll-014",
+"s": "Anatomy",
+"t": "Lower limb",
+"q": "A Lisfranc injury involves disruption of the:",
+"o": [
+"Talonavicular joint",
+"Tarsometatarsal joints",
+"Ankle mortise",
+"Subtalar joint"
+],
+"a": 1,
+"e": "Lisfranc injuries disrupt the tarsometatarsal joints, often the ligament from the medial cuneiform to the second metatarsal base. Plantar bruising and diastasis between the first and second metatarsal bases on weight-bearing X-ray are clues. Missed injuries cause chronic pain.",
+"p": "Plantar midfoot bruising is a red flag for Lisfranc injury.",
+"m": "'Lisfranc = Line between tarsals and metatarsals' — check for a gap between M1 and M2."
+},
+{
+"id": "ana-ll-015",
+"s": "Anatomy",
+"t": "Lower limb",
+"q": "Which nerve passes through the tarsal tunnel behind the medial malleolus?",
+"o": [
+"Deep fibular",
+"Tibial",
+"Sural",
+"Saphenous"
+],
+"a": 1,
+"e": "The tibial nerve runs with the posterior tibial artery under the flexor retinaculum behind the medial malleolus. Order from front to back: Tibialis posterior, flexor Digitorum longus, Artery, Nerve, flexor Hallucis longus.",
+"p": "",
+"m": "'Tom, Dick And Nervous Harry': Tibialis posterior, Digitorum, Artery, Nerve, Hallucis."
+},
+{
+"id": "ana-ll-016",
+"s": "Anatomy",
+"t": "Lower limb",
+"q": "Trendelenburg gait (the pelvis drops on the opposite side when standing on one leg) indicates weakness of:",
+"o": [
+"Gluteus maximus",
+"Gluteus medius and minimus on the stance side",
+"Iliopsoas",
+"Quadriceps"
+],
+"a": 1,
+"e": "Gluteus medius and minimus, supplied by the superior gluteal nerve, keep the pelvis level during single-leg stance. If they are weak, the pelvis sags on the unsupported side. A poorly placed gluteal injection can injure the superior gluteal nerve.",
+"p": "",
+"m": "'Sound side sags' — the weak muscle is on the side you stand on."
+},
+{
+"id": "ana-ab-014",
+"s": "Anatomy",
+"t": "Abdomen",
+"q": "Which landmark lies at the transpyloric plane (L1)?",
+"o": [
+"Umbilicus",
+"Pylorus, pancreatic neck, renal hila, gallbladder fundus",
+"Aortic bifurcation",
+"Iliac crests"
+],
+"a": 1,
+"e": "The transpyloric plane lies halfway between the jugular notch and pubic symphysis at about L1. Structures at this level include the pylorus, pancreatic neck, duodenojejunal flexure, gallbladder fundus, renal hila and the origin of the SMA. The aorta bifurcates at L4.",
+"p": "",
+"m": "'L1 = Lots at the Level of the pylorus.' Aorta splits at L4 (umbilicus roughly)."
+},
+{
+"id": "ana-ab-015",
+"s": "Anatomy",
+"t": "Abdomen",
+"q": "Free intraperitoneal fluid in a supine patient on FAST most often collects first in:",
+"o": [
+"Left upper quadrant",
+"Hepatorenal pouch (Morison's pouch)",
+"Pelvis in all patients",
+"Pericardium"
+],
+"a": 1,
+"e": "Morison's pouch, between the liver and right kidney, is the most dependent upper abdominal space in a supine patient and the most sensitive single FAST window. In the pelvis, fluid collects in the rectovesical or rectouterine pouch.",
+"p": "",
+"m": "'Morison's = Most dependent upper spot (RUQ).'"
+},
+{
+"id": "ana-th-015",
+"s": "Anatomy",
+"t": "Thorax",
+"q": "The SA node is located in the:",
+"o": [
+"Interventricular septum",
+"Right atrium near the opening of the SVC",
+"Left atrium",
+"Coronary sinus"
+],
+"a": 1,
+"e": "The SA node sits in the wall of the right atrium at the junction with the SVC, near the top of the crista terminalis. The AV node lies in the triangle of Koch near the coronary sinus opening.",
+"p": "",
+"m": "'SA = Superior (near the SVC); AV = lower, near the coronary sinus.'"
+},
+{
+"id": "ana-pv-009",
+"s": "Anatomy",
+"t": "Pelvis and perineum",
+"q": "The rectouterine pouch (pouch of Douglas) is clinically important because:",
+"o": [
+"It is the lowest point of the female peritoneal cavity, where fluid collects",
+"It contains the ureters",
+"It holds the uterine artery",
+"It communicates with the vagina directly"
+],
+"a": 0,
+"e": "In the upright or supine female, the pouch of Douglas is the most dependent part of the peritoneal cavity. Blood from a ruptured ectopic pregnancy or pus from pelvic infection collects there, and it is a key window on pelvic ultrasound.",
+"p": "Free fluid in the pouch of Douglas with a positive pregnancy test suggests ruptured ectopic.",
+"m": "'Douglas is down deep' — lowest point, where fluid pools."
+},
+{
+"id": "ana-bk-007",
+"s": "Anatomy",
+"t": "Spine and back",
+"q": "Which structure is pierced last before entering the subarachnoid space during lumbar puncture?",
+"o": [
+"Ligamentum flavum",
+"Dura and arachnoid mater",
+"Supraspinous ligament",
+"Interspinous ligament"
+],
+"a": 1,
+"e": "The needle passes skin, subcutaneous tissue, supraspinous ligament, interspinous ligament, ligamentum flavum (a 'give'), epidural space, then dura and arachnoid into the subarachnoid space. Epidural anaesthesia stops in the epidural space.",
+"p": "",
+"m": "'Some Smart Students Instantly Love Every Damn Anatomy' — Skin, Subcutaneous, Supraspinous, Interspinous, Ligamentum flavum, Epidural, Dura, Arachnoid."
+},
+{
+"id": "ana-ne-014",
+"s": "Anatomy",
+"t": "Neuroanatomy",
+"q": "Horner syndrome comprises:",
+"o": [
+"Mydriasis, ptosis and sweating",
+"Miosis, partial ptosis and anhidrosis on the affected side",
+"Exophthalmos and diplopia",
+"Complete ptosis with a dilated pupil"
+],
+"a": 1,
+"e": "Interruption of the oculosympathetic pathway causes a small pupil, mild ptosis (paralysis of Müller's muscle) and reduced sweating. Causes include carotid dissection, Pancoast tumour, lateral medullary stroke and cervical cord lesions.",
+"p": "Acute painful Horner syndrome should prompt imaging for carotid dissection.",
+"m": "'Horner = MAP': Miosis, Anhidrosis, Ptosis."
+},
+{
+"id": "pat-cv-001",
+"s": "Pathology",
+"t": "Cardiovascular pathology",
+"q": "Following a myocardial infarction, myocardial rupture is most likely to occur at around:",
+"o": [
+"Within the first hour",
+"3–7 days",
+"4–6 weeks",
+"After 6 months"
+],
+"a": 1,
+"e": "At 3–7 days, the infarct is soft as macrophages clear necrotic tissue before collagen is laid down. This is when free wall rupture (tamponade), septal rupture or papillary muscle rupture are most likely. Dressler syndrome (autoimmune pericarditis) occurs weeks later.",
+"p": "",
+"m": "'Days 3–7, the wall is soft as jelly' — macrophages eat the dead muscle before scar forms."
+},
+{
+"id": "pat-cv-002",
+"s": "Pathology",
+"t": "Cardiovascular pathology",
+"q": "Which is the earliest lesion in atherosclerosis?",
+"o": [
+"Fibrous cap",
+"Fatty streak of lipid-laden foam cells",
+"Calcified plaque",
+"Thrombosed plaque"
+],
+"a": 1,
+"e": "Fatty streaks, made of intimal macrophages full of oxidised LDL (foam cells), appear as early as childhood. They progress to fibrofatty plaques with a necrotic lipid core and fibrous cap. Rupture of a thin-capped plaque triggers thrombosis and acute coronary syndrome.",
+"p": "",
+"m": "'Atherosclerosis grows: streak → plaque → cap → crack → clot.'"
+},
+{
+"id": "pat-cv-003",
+"s": "Pathology",
+"t": "Cardiovascular pathology",
+"q": "Stanford type A aortic dissection is defined by:",
+"o": [
+"Involvement of the descending aorta only",
+"Involvement of the ascending aorta, regardless of origin",
+"Involvement of the abdominal aorta only",
+"A dissection smaller than 5 cm"
+],
+"a": 1,
+"e": "Stanford A involves the ascending aorta and needs emergency surgery because of the risk of tamponade, aortic regurgitation and coronary involvement. Type B involves only the descending aorta and is usually managed medically unless complicated.",
+"p": "Tearing chest pain radiating to the back with pulse or BP differences between arms suggests dissection.",
+"m": "'A = Ascending = Act now (surgery). B = Beyond the arch = BP control.'"
+},
+{
+"id": "pat-cv-004",
+"s": "Pathology",
+"t": "Cardiovascular pathology",
+"q": "Infective endocarditis in a person who injects drugs most commonly affects which valve?",
+"o": [
+"Mitral",
+"Aortic",
+"Tricuspid",
+"Pulmonary"
+],
+"a": 2,
+"e": "Injected bacteria (usually S. aureus) first meet the right-sided valves, so tricuspid endocarditis is typical. Septic pulmonary emboli can cause multiple cavitating lung lesions. In the general population, the mitral and aortic valves are more often involved.",
+"p": "",
+"m": "'Tricuspid for Tracks' (injection). 'Drugs enter Right, the valve gets Ruined.'"
+},
+{
+"id": "pat-cv-005",
+"s": "Pathology",
+"t": "Cardiovascular pathology",
+"q": "Rheumatic heart disease follows group A streptococcal infection because of:",
+"o": [
+"Direct bacterial invasion of valves",
+"Molecular mimicry between streptococcal M protein and cardiac antigens",
+"Toxin-mediated myocyte necrosis",
+"Immune complex deposition only"
+],
+"a": 1,
+"e": "Antibodies and T cells against streptococcal M protein cross-react with cardiac proteins, causing pancarditis and chronic valve scarring, most often mitral stenosis. It remains common in Aboriginal and Torres Strait Islander and Pacific Islander communities.",
+"p": "",
+"m": "Jones major criteria 'JONES': Joints, O (heart shaped: carditis), Nodules, Erythema marginatum, Sydenham chorea."
+},
+{
+"id": "pat-cv-006",
+"s": "Pathology",
+"t": "Cardiovascular pathology",
+"q": "Hypertrophic cardiomyopathy causes sudden death in young athletes mainly through:",
+"o": [
+"Aortic dissection",
+"Ventricular arrhythmias, plus dynamic outflow obstruction",
+"Pulmonary embolism",
+"Complete heart block"
+],
+"a": 1,
+"e": "HCM is an inherited sarcomere disease with asymmetric septal hypertrophy and disordered myocytes. The disarray and fibrosis predispose to VT and VF, and the thickened septum can obstruct LV outflow, worsening with dehydration or reduced preload.",
+"p": "A murmur that increases with Valsalva or standing suggests HCM.",
+"m": "'HCM murmur gets Louder when the heart gets Less blood' (Valsalva, standing)."
+},
+{
+"id": "pat-rs-001",
+"s": "Pathology",
+"t": "Respiratory pathology",
+"q": "The main pathological feature of emphysema is:",
+"o": [
+"Bronchial gland hypertrophy",
+"Permanent enlargement of airspaces distal to terminal bronchioles with wall destruction",
+"Interstitial fibrosis",
+"Alveolar fluid filling"
+],
+"a": 1,
+"e": "Emphysema destroys alveolar walls, reducing surface area for gas exchange and elastic recoil, which leads to air trapping. Smoking causes centriacinar (upper lobe) emphysema; alpha-1 antitrypsin deficiency causes panacinar (lower lobe) disease.",
+"p": "",
+"m": "'Emphysema = Empty, Enlarged spaces with walls Eaten.' Smoking: upper. A1AT: lower."
+},
+{
+"id": "pat-rs-002",
+"s": "Pathology",
+"t": "Respiratory pathology",
+"q": "ARDS is characterised pathologically in the acute phase by:",
+"o": [
+"Granulomas",
+"Diffuse alveolar damage with hyaline membranes",
+"Eosinophilic infiltration",
+"Bronchiectasis"
+],
+"a": 1,
+"e": "Injury to the alveolar–capillary membrane causes protein-rich fluid to leak into alveoli. Hyaline membranes of fibrin and cell debris line the alveoli, impairing gas exchange and compliance. It can progress to fibrosis.",
+"p": "Lung-protective ventilation with low tidal volumes improves survival in ARDS.",
+"m": "'ARDS = Alveoli Ruined, Drowning in protein Soup' (hyaline membranes)."
+},
+{
+"id": "pat-rs-003",
+"s": "Pathology",
+"t": "Respiratory pathology",
+"q": "A primary spontaneous pneumothorax typically occurs in:",
+"o": [
+"Elderly patients with COPD",
+"Tall, thin young males, often smokers, from rupture of apical blebs",
+"Patients after trauma only",
+"Ventilated patients only"
+],
+"a": 1,
+"e": "Primary spontaneous pneumothorax arises from rupture of small subpleural apical blebs in people without known lung disease. Secondary pneumothorax occurs with underlying disease (COPD, cystic fibrosis) and is more dangerous because reserve is lower.",
+"p": "",
+"m": "'Tall Thin Teenager (+ Tobacco) = Torn bleb.'"
+},
+{
+"id": "pat-rs-004",
+"s": "Pathology",
+"t": "Respiratory pathology",
+"q": "Asbestos exposure is most specifically associated with:",
+"o": [
+"Small cell lung cancer",
+"Malignant pleural mesothelioma",
+"Sarcoidosis",
+"Silicosis"
+],
+"a": 1,
+"e": "Asbestos causes pleural plaques, asbestosis (lower lobe fibrosis), lung carcinoma (synergistic with smoking) and mesothelioma. Mesothelioma has a long latency of 20–40 years. Australia has one of the world's highest rates.",
+"p": "",
+"m": "'Asbestos goes to the pleura: plaques and mesothelioma, decades later.'"
+},
+{
+"id": "pat-rn-001",
+"s": "Pathology",
+"t": "Renal pathology",
+"q": "Which finding is most typical of nephrotic syndrome?",
+"o": [
+"Haematuria with red cell casts",
+"Proteinuria above 3.5 g/day, hypoalbuminaemia, oedema and hyperlipidaemia",
+"Oliguria with hypertension only",
+"Isolated pyuria"
+],
+"a": 1,
+"e": "Nephrotic syndrome reflects podocyte injury and heavy protein loss. Patients are hypercoagulable (urinary loss of antithrombin), prone to infection and have high lipids. Nephritic syndrome features haematuria, red cell casts, hypertension and reduced GFR.",
+"p": "Renal vein thrombosis is a complication of nephrotic syndrome, especially membranous nephropathy.",
+"m": "Nephrotic = 'Protein Pours out' (with oedema and fat). Nephritic = 'blood and hypertension' — 'nephrITic = InflammaTion'."
+},
+{
+"id": "pat-rn-002",
+"s": "Pathology",
+"t": "Renal pathology",
+"q": "Muddy brown granular casts in urine suggest:",
+"o": [
+"Prerenal AKI",
+"Acute tubular necrosis",
+"Glomerulonephritis",
+"Pyelonephritis"
+],
+"a": 1,
+"e": "Sloughed necrotic tubular cells form muddy brown granular casts in ATN, which follows ischaemia or nephrotoxins. Red cell casts suggest glomerulonephritis, and white cell casts suggest pyelonephritis or interstitial nephritis.",
+"p": "",
+"m": "'Muddy brown = dead tubules (ATN); Red casts = Glomeruli; White casts = Infection or Interstitial.'"
+},
+{
+"id": "pat-rn-003",
+"s": "Pathology",
+"t": "Renal pathology",
+"q": "Post-streptococcal glomerulonephritis typically presents:",
+"o": [
+"Simultaneously with pharyngitis",
+"1–3 weeks after a streptococcal throat or skin infection",
+"Years after infection",
+"Only in adults"
+],
+"a": 1,
+"e": "Immune complexes form and deposit in glomeruli, causing a nephritic picture with haematuria, oedema, hypertension and low C3. It follows pharyngitis by 1–2 weeks and impetigo by 3–6 weeks. IgA nephropathy, by contrast, causes haematuria within days of infection.",
+"p": "",
+"m": "'Post-strep waits (1–3 weeks); IgA comes Immediately (1–2 days).'"
+},
+{
+"id": "pat-gi-001",
+"s": "Pathology",
+"t": "GI and liver pathology",
+"q": "The most common cause of acute pancreatitis in Australia is:",
+"o": [
+"Hypertriglyceridaemia",
+"Gallstones",
+"Drugs",
+"Trauma"
+],
+"a": 1,
+"e": "Gallstones and alcohol together cause most acute pancreatitis. Other causes include hypertriglyceridaemia, hypercalcaemia, ERCP, trauma, drugs and infection.",
+"p": "",
+"m": "Pancreatitis causes 'I GET SMASHED': Idiopathic, Gallstones, Ethanol, Trauma, Steroids, Mumps, Autoimmune, Scorpion sting, Hyperlipidaemia/Hypercalcaemia, ERCP, Drugs."
+},
+{
+"id": "pat-gi-002",
+"s": "Pathology",
+"t": "GI and liver pathology",
+"q": "Which feature characterises Crohn's disease rather than ulcerative colitis?",
+"o": [
+"Continuous mucosal inflammation starting at the rectum",
+"Transmural inflammation with skip lesions and granulomas",
+"Crypt abscesses only",
+"Disease limited to the colon"
+],
+"a": 1,
+"e": "Crohn's can affect any part of the gut, most often the terminal ileum, with transmural inflammation, skip lesions, fistulae, strictures and non-caseating granulomas. Ulcerative colitis is continuous, mucosal-only and starts in the rectum.",
+"p": "",
+"m": "Crohn's 'CHAMPS': Cobblestones, High temperature, Abscess/fistula, Mouth to anus, Perianal, Skip lesions. UC = 'Up from the rectum, Continuous'."
+},
+{
+"id": "pat-gi-003",
+"s": "Pathology",
+"t": "GI and liver pathology",
+"q": "Spontaneous bacterial peritonitis in cirrhosis is diagnosed when ascitic fluid shows:",
+"o": [
+"Red cells above 50 per µL",
+"Neutrophils above 250 cells/µL",
+"Protein above 30 g/L",
+"Amylase above 100"
+],
+"a": 1,
+"e": "An ascitic neutrophil count above 250 cells/µL indicates SBP, usually due to gut-derived Gram-negative bacteria. Patients may have only subtle signs, so tap new or worsening ascites. Treat with antibiotics and albumin.",
+"p": "",
+"m": "'250 is the magic number' for ascitic neutrophils."
+},
+{
+"id": "pat-gi-004",
+"s": "Pathology",
+"t": "GI and liver pathology",
+"q": "Which finding best indicates a cirrhotic (portal hypertensive) cause of ascites?",
+"o": [
+"Serum–ascites albumin gradient (SAAG) ≥11 g/L",
+"SAAG below 11 g/L",
+"High ascitic protein only",
+"Low ascitic glucose"
+],
+"a": 0,
+"e": "SAAG ≥11 g/L indicates portal hypertension (cirrhosis, heart failure, Budd–Chiari). A SAAG below 11 g/L suggests peritoneal causes such as malignancy, TB or pancreatitis.",
+"p": "",
+"m": "'SAAG ≥11 = high pressure (portal); <11 = peritoneal problem.'"
+},
+{
+"id": "pat-gi-005",
+"s": "Pathology",
+"t": "GI and liver pathology",
+"q": "Paracetamol hepatotoxicity damages mainly which zone of the liver lobule?",
+"o": [
+"Zone 1 (periportal)",
+"Zone 2",
+"Zone 3 (centrilobular)",
+"All zones equally"
+],
+"a": 2,
+"e": "Zone 3, around the central vein, has the most CYP2E1 activity and the lowest oxygen tension. It is damaged first by paracetamol toxicity and by ischaemia ('shock liver'). Zone 1 is affected by some toxins carried in portal blood.",
+"p": "",
+"m": "'Zone 3 = the end of the line' — least oxygen, most CYP2E1."
+},
+{
+"id": "pat-ns-001",
+"s": "Pathology",
+"t": "Neuropathology",
+"q": "The commonest cause of spontaneous (non-traumatic) subarachnoid haemorrhage is:",
+"o": [
+"Arteriovenous malformation",
+"Ruptured berry (saccular) aneurysm",
+"Hypertensive bleed",
+"Tumour"
+],
+"a": 1,
+"e": "About 85% of spontaneous SAH is due to ruptured saccular aneurysms, mostly at the circle of Willis branch points. Risk factors include smoking, hypertension, polycystic kidney disease and family history. Classic presentation is a sudden 'thunderclap' headache.",
+"p": "",
+"m": "'Thunderclap = Berry burst' (85%)."
+},
+{
+"id": "pat-ns-002",
+"s": "Pathology",
+"t": "Neuropathology",
+"q": "Hypertensive intracerebral haemorrhage most commonly occurs in the:",
+"o": [
+"Frontal cortex",
+"Basal ganglia (putamen) and thalamus",
+"Occipital pole",
+"Cerebellar vermis only"
+],
+"a": 1,
+"e": "Chronic hypertension damages small penetrating arteries (lipohyalinosis and Charcot–Bouchard microaneurysms). Bleeds occur in the putamen, thalamus, pons and cerebellum. Lobar haemorrhages in older people suggest amyloid angiopathy.",
+"p": "",
+"m": "'Hypertension bleeds Deep (basal ganglia, thalamus, pons); Amyloid bleeds Lobar.'"
+},
+{
+"id": "pat-ns-003",
+"s": "Pathology",
+"t": "Neuropathology",
+"q": "Guillain–Barré syndrome is best described as:",
+"o": [
+"A CNS demyelinating disease",
+"An acute immune-mediated peripheral polyneuropathy, often after infection",
+"A disorder of the neuromuscular junction",
+"A spinal cord infarct"
+],
+"a": 1,
+"e": "GBS often follows Campylobacter or viral infection. Molecular mimicry leads to peripheral nerve demyelination or axonal damage, causing ascending weakness and areflexia. Respiratory failure and autonomic instability are the main dangers; monitor FVC.",
+"p": "Serial FVC is more useful than SpO2 for catching respiratory failure in GBS.",
+"m": "'GBS goes up the Ladder' (ascending), and 'Reflexes are Gone'."
+},
+{
+"id": "pat-ns-004",
+"s": "Pathology",
+"t": "Neuropathology",
+"q": "Myasthenia gravis is caused by:",
+"o": [
+"Antibodies against voltage-gated calcium channels",
+"Antibodies against postsynaptic nicotinic acetylcholine receptors",
+"Demyelination of motor nerves",
+"Anterior horn cell loss"
+],
+"a": 1,
+"e": "Autoantibodies block and destroy acetylcholine receptors at the neuromuscular junction, causing fatigable weakness (ptosis, diplopia, bulbar weakness). Lambert–Eaton involves antibodies to presynaptic calcium channels and improves with repeated effort.",
+"p": "Myasthenic crisis can be triggered by infection and some antibiotics (aminoglycosides, fluoroquinolones).",
+"m": "'Myasthenia = Muscles get tired with use.' Lambert–Eaton 'Lifts with effort'."
+},
+{
+"id": "pat-ns-005",
+"s": "Pathology",
+"t": "Neuropathology",
+"q": "Wernicke encephalopathy results from deficiency of:",
+"o": [
+"Vitamin B12",
+"Thiamine (vitamin B1)",
+"Folate",
+"Niacin"
+],
+"a": 1,
+"e": "Thiamine is a cofactor for pyruvate dehydrogenase and alpha-ketoglutarate dehydrogenase. Deficiency, common in alcohol use disorder and malnutrition, causes confusion, ophthalmoplegia and ataxia. Give thiamine before glucose to avoid precipitating it.",
+"p": "",
+"m": "Wernicke 'COAT': Confusion, Ophthalmoplegia, Ataxia, Thiamine. 'Thiamine before glucose.'"
+},
+{
+"id": "pat-en-001",
+"s": "Pathology",
+"t": "Endocrine pathology",
+"q": "The most common cause of hyperthyroidism is:",
+"o": [
+"Toxic multinodular goitre",
+"Graves' disease",
+"Thyroid carcinoma",
+"Pituitary adenoma"
+],
+"a": 1,
+"e": "Graves' disease is caused by TSH-receptor stimulating antibodies, producing diffuse goitre, thyrotoxicosis, ophthalmopathy and pretibial myxoedema. Toxic multinodular goitre is common in older people.",
+"p": "",
+"m": "'Graves = Gland Gets stimulated by antibodies' — eyes and shins are Graves-only clues."
+},
+{
+"id": "pat-en-002",
+"s": "Pathology",
+"t": "Endocrine pathology",
+"q": "Phaeochromocytoma arises from:",
+"o": [
+"Adrenal cortex zona glomerulosa",
+"Chromaffin cells of the adrenal medulla",
+"Thyroid C cells",
+"Pituitary somatotrophs"
+],
+"a": 1,
+"e": "Phaeochromocytomas secrete catecholamines, causing episodic headache, sweating, palpitations and hypertension. Diagnosis is by plasma or urine metanephrines. Before surgery, alpha-blockade must precede beta-blockade to avoid unopposed alpha vasoconstriction.",
+"p": "",
+"m": "Phaeo 'rule of 10s' (classic teaching): 10% bilateral, 10% extra-adrenal, 10% malignant. Symptoms: 'Pain (headache), Perspiration, Palpitations, Pressure'."
+},
+{
+"id": "pat-en-003",
+"s": "Pathology",
+"t": "Endocrine pathology",
+"q": "The most common cause of primary hyperparathyroidism is:",
+"o": [
+"Parathyroid carcinoma",
+"A single parathyroid adenoma",
+"Four-gland hyperplasia",
+"Chronic kidney disease"
+],
+"a": 1,
+"e": "About 85% of primary hyperparathyroidism is due to a single adenoma. It causes hypercalcaemia with inappropriately normal or high PTH. Secondary hyperparathyroidism is a response to low calcium, often from CKD or vitamin D deficiency.",
+"p": "",
+"m": "Hypercalcaemia symptoms 'Bones, stones, abdominal groans, psychic moans, thrones (polyuria)'."
+},
+{
+"id": "pat-en-004",
+"s": "Pathology",
+"t": "Endocrine pathology",
+"q": "Myxoedema coma is the severe decompensated form of:",
+"o": [
+"Thyrotoxicosis",
+"Hypothyroidism",
+"Adrenal insufficiency",
+"Diabetes insipidus"
+],
+"a": 1,
+"e": "Myxoedema coma presents with depressed consciousness, hypothermia, bradycardia, hypoventilation, hyponatraemia and hypoglycaemia. It is often triggered by infection, cold or sedatives in elderly patients with untreated hypothyroidism.",
+"p": "Give steroids with thyroid replacement until adrenal insufficiency is excluded.",
+"m": "'Myxoedema = Everything slow and Cold.'"
+},
+{
+"id": "pat-hm-009",
+"s": "Pathology",
+"t": "Haematological pathology",
+"q": "Auer rods on a blood film are characteristic of:",
+"o": [
+"Chronic lymphocytic leukaemia",
+"Acute myeloid leukaemia",
+"Iron deficiency",
+"Hereditary spherocytosis"
+],
+"a": 1,
+"e": "Auer rods are needle-like cytoplasmic inclusions of fused granules in myeloblasts. They are especially numerous in acute promyelocytic leukaemia, which causes DIC and is a haematological emergency.",
+"p": "",
+"m": "'Auer rods = AML' (A for A)."
+},
+{
+"id": "pat-hm-010",
+"s": "Pathology",
+"t": "Haematological pathology",
+"q": "Multiple myeloma is a malignancy of:",
+"o": [
+"T lymphocytes",
+"Plasma cells",
+"Megakaryocytes",
+"Myeloid precursors"
+],
+"a": 1,
+"e": "Monoclonal plasma cells produce a paraprotein and cause bone destruction, anaemia, renal failure and hypercalcaemia. Bence Jones proteins (light chains) in urine damage tubules.",
+"p": "",
+"m": "Myeloma 'CRAB': hyperCalcaemia, Renal failure, Anaemia, Bone lesions."
+},
+{
+"id": "pat-hm-011",
+"s": "Pathology",
+"t": "Haematological pathology",
+"q": "Which is a feature of haemolytic anaemia?",
+"o": [
+"Low reticulocyte count",
+"Raised unconjugated bilirubin, raised LDH and low haptoglobin",
+"Low LDH",
+"High haptoglobin"
+],
+"a": 1,
+"e": "Red cell destruction releases haemoglobin (raising unconjugated bilirubin and LDH) and consumes haptoglobin. The marrow responds with reticulocytosis. A positive direct antiglobulin (Coombs) test indicates immune-mediated haemolysis.",
+"p": "",
+"m": "Haemolysis 'LDH Up, Bilirubin Up, Retics Up, Haptoglobin Hides (down)'."
+},
+{
+"id": "pat-im-010",
+"s": "Pathology",
+"t": "Immunology",
+"q": "A transfusion of ABO-incompatible blood causes an acute haemolytic reaction mainly through:",
+"o": [
+"IgE mast cell degranulation",
+"Preformed IgM antibodies activating complement and causing intravascular haemolysis",
+"T-cell cytotoxicity",
+"Delayed IgG formation"
+],
+"a": 1,
+"e": "Naturally occurring anti-A or anti-B IgM binds the transfused red cells and activates complement, causing rapid intravascular haemolysis, fever, hypotension, haemoglobinuria, DIC and renal failure. It is usually due to clerical error. Stop the transfusion immediately.",
+"p": "",
+"m": "'Wrong blood = IgM + complement = cells burst in the vessels.'"
+},
+{
+"id": "pat-im-011",
+"s": "Pathology",
+"t": "Immunology",
+"q": "Transfusion-related acute lung injury (TRALI) is characterised by:",
+"o": [
+"Circulatory overload with high BP and raised JVP",
+"Non-cardiogenic pulmonary oedema within 6 hours of transfusion",
+"Delayed haemolysis after 1 week",
+"Urticaria only"
+],
+"a": 1,
+"e": "TRALI is usually caused by donor antibodies (anti-HLA or anti-neutrophil) activating recipient neutrophils in the lungs, causing capillary leak. It presents within 6 hours with hypoxia, often fever and hypotension. TACO (circulatory overload) has hypertension and responds to diuretics.",
+"p": "",
+"m": "'TRALI = Tight lungs, Low BP; TACO = Too much volume, high BP.'"
+},
+{
+"id": "pat-mi-015",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "Which organism causes Q fever, an occupational risk for abattoir and farm workers in Australia?",
+"o": [
+"Brucella abortus",
+"Coxiella burnetii",
+"Leptospira interrogans",
+"Rickettsia australis"
+],
+"a": 1,
+"e": "Coxiella burnetii is spread by inhaling dust contaminated by infected livestock birth products. It causes flu-like illness, pneumonia, hepatitis and occasionally chronic endocarditis. A vaccine is available for at-risk workers in Australia.",
+"p": "",
+"m": "'Q fever = Queasy farmer' — cattle, sheep, goats and their birth products."
+},
+{
+"id": "pat-mi-016",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "Leptospirosis is transmitted mainly through:",
+"o": [
+"Mosquito bites",
+"Contact with water or soil contaminated by animal urine",
+"Person-to-person droplets",
+"Undercooked chicken"
+],
+"a": 1,
+"e": "Leptospira enter through skin abrasions or mucous membranes after exposure to water contaminated with rodent or livestock urine, often after flooding. Severe disease (Weil's disease) causes jaundice, AKI and pulmonary haemorrhage.",
+"p": "",
+"m": "'Lepto = Leaky rat urine in flood water.'"
+},
+{
+"id": "pat-mi-017",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "Which virus causes infectious mononucleosis and atypical lymphocytes on a film?",
+"o": [
+"CMV only",
+"Epstein–Barr virus",
+"HHV-6",
+"Parvovirus B19"
+],
+"a": 1,
+"e": "EBV infects B cells via CD21, and the cytotoxic T-cell response produces atypical lymphocytes. Features include fever, pharyngitis, lymphadenopathy and splenomegaly. Amoxicillin often causes a rash. Avoid contact sport for several weeks because of splenic rupture risk.",
+"p": "",
+"m": "'EBV = Enlarged spleen, B cells, Vomit-inducing sore throat' — and 'Amoxicillin rash'."
+},
+{
+"id": "pat-mi-018",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "Pseudomonas aeruginosa is characteristically:",
+"o": [
+"A Gram-positive coccus",
+"An aerobic, non-fermenting Gram-negative rod",
+"An obligate anaerobe",
+"An acid-fast bacillus"
+],
+"a": 1,
+"e": "Pseudomonas thrives in moist environments and causes infections in burns, cystic fibrosis, ventilated patients and neutropenia. It is intrinsically resistant to many antibiotics. Hot-tub folliculitis and otitis externa are community examples.",
+"p": "",
+"m": "Pseudomonas 'Green (pyocyanin) and smells like Grapes', 'loves water'."
+},
+{
+"id": "pat-mi-019",
+"s": "Pathology",
+"t": "Microbiology",
+"q": "Scrub typhus (Orientia tsutsugamushi) in northern Australia is transmitted by:",
+"o": [
+"Ticks",
+"Larval mites (chiggers)",
+"Mosquitoes",
+"Fleas"
+],
+"a": 1,
+"e": "Larval trombiculid mites transmit Orientia, typically in Far North Queensland. An eschar at the bite site, fever, headache and rash are typical. Doxycycline is the treatment.",
+"p": "",
+"m": "'Scrub typhus = Scrubland chiggers leave an Eschar.'"
+},
+{
+"id": "pat-ne-010",
+"s": "Pathology",
+"t": "Neoplasia",
+"q": "The tumour suppressor gene most frequently mutated in human cancers is:",
+"o": [
+"RAS",
+"TP53",
+"MYC",
+"BCR-ABL"
+],
+"a": 1,
+"e": "p53 halts the cell cycle or triggers apoptosis in response to DNA damage, so it is called the 'guardian of the genome'. Loss of function lets damaged cells survive. RAS and MYC are oncogenes; BCR-ABL is a fusion oncogene in CML.",
+"p": "",
+"m": "'p53 = guardian of the genome' — two hits needed for tumour suppressors."
+},
+{
+"id": "pat-ne-011",
+"s": "Pathology",
+"t": "Neoplasia",
+"q": "Carcinoma in situ is defined as:",
+"o": [
+"Malignant cells invading the basement membrane",
+"Full-thickness dysplasia without basement membrane invasion",
+"Benign hyperplasia",
+"Metastatic deposit"
+],
+"a": 1,
+"e": "Carcinoma in situ has full-thickness epithelial atypia but an intact basement membrane, so it cannot metastasise. Once the basement membrane is breached, the tumour is invasive and can reach lymphatics and blood vessels.",
+"p": "",
+"m": "'In situ = In its place' (basement membrane intact)."
+},
+{
+"id": "pat-ci-009",
+"s": "Pathology",
+"t": "Cell injury",
+"q": "Heat stroke causes multi-organ injury mainly through:",
+"o": [
+"Hypothermic enzyme slowing",
+"Direct thermal cytotoxicity, endothelial injury and systemic inflammation",
+"Hyperkalaemia alone",
+"Dehydration alone"
+],
+"a": 1,
+"e": "Core temperatures above about 40 °C denature proteins, disrupt membranes and damage endothelium. Gut barrier leakage causes endotoxaemia and a SIRS-like response, with DIC, rhabdomyolysis, AKI and liver injury. Rapid cooling is the key treatment.",
+"p": "",
+"m": "'Heat stroke = the body is being cooked' — cool first, ask later."
+},
+{
+"id": "pat-in-010",
+"s": "Pathology",
+"t": "Inflammation",
+"q": "Eosinophils are prominent in which conditions?",
+"o": [
+"Bacterial pneumonia",
+"Parasitic infections and allergic reactions",
+"Viral infections",
+"Acute appendicitis"
+],
+"a": 1,
+"e": "Eosinophils fight helminths and are recruited by IL-5 in allergic (Th2) responses. Eosinophilia occurs in asthma, drug reactions, parasites and some malignancies and vasculitides.",
+"p": "",
+"m": "Eosinophilia 'NAACP': Neoplasia, Allergy/Asthma, Addison's, Collagen vascular disease, Parasites."
+},
+{
+"id": "pat-hd-011",
+"s": "Pathology",
+"t": "Haemodynamics",
+"q": "Compartment syndrome develops when:",
+"o": [
+"Arterial pressure exceeds compartment pressure",
+"Compartment pressure rises enough to reduce capillary perfusion",
+"Veins are completely blocked only",
+"Muscle contracts strongly"
+],
+"a": 1,
+"e": "Rising pressure in a closed fascial space compresses veins and capillaries, causing ischaemia, which leads to more swelling. Pain out of proportion and pain on passive stretch are early signs. Pulses are usually preserved until late. Fasciotomy is the treatment.",
+"p": "",
+"m": "'Pain, Pain on stretch, Pressure' are early; 'Pulselessness, Pallor, Paralysis' are late."
+},
+{
+"id": "pat-hd-012",
+"s": "Pathology",
+"t": "Haemodynamics",
+"q": "Neurogenic shock after a high spinal cord injury typically produces:",
+"o": [
+"Hypotension with tachycardia",
+"Hypotension with bradycardia and warm peripheries",
+"Hypertension with bradycardia",
+"Cold peripheries and tachycardia"
+],
+"a": 1,
+"e": "Injury above about T6 disrupts sympathetic outflow, causing vasodilation (warm peripheries) and unopposed vagal tone (bradycardia). Hypovolaemia must be excluded first in a trauma patient.",
+"p": "",
+"m": "'Neurogenic shock is warm and slow' — the only shock where the heart rate drops."
 }
 ]
 }
